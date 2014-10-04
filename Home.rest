@@ -1,1 +1,63 @@
-Welcome to the SoapySDR wiki!
+==========================================
+Welcome to the SoapySDR project
+==========================================
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/soapy_sdr_logo.png
+
+*A fresh and clean vendor neutral and platform independent SDR support library*
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Features
+^^^^^^^^^^^^^^^^^^^^^^^
+
+SoapySDR is an open-source generalized C++ API and runtime library for interfacing with SDR devices.
+With SoapySDR, you can instantiate, configure, and stream with an SDR device.
+
+**Vendor neutral**
+
+SoapySDR is not tied to any particular SDR hardware vendor.
+We try to generalize the SoapySDR API to support most devices out there,
+while providing hooks for users to access vendor-specific funtionalities.
+
+**Platform independent**
+
+SoapySDR is not specific to any particular SDR platform.
+We wrote SoapySDR to help platform creators interface with SDRs
+without getting lost in the details of a given device.
+
+**Modular architecture**
+
+SoapySDR supports SDR devices through runtime-loadable modules.
+This allows users to build and install device support against an existing SoapySDR installation
+without disturbing the existing installation or requiring recompilation of the platform.
+
+**Licence friendly**
+
+SoapySDR is released under a permissive free software license.
+This makes SoapySDR applicable for both open-source projects and commercial uses.
+Regardless of SoapySDR licensing, we must always respect the licensing of platform and vendor software.
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Dependencies
+^^^^^^^^^^^^^^^^^^^^^^^
+
+SoapySDR itself has very few dependencies.
+To build SoapySDR, the only dependencies are a C++ compiler, CMake, and either Boost or C++11 support.
+However, individual vendor dependencies may vary widely.
+
+^^^^^^^^^^^^^^^^^^^^^^^
+Client libraries
+^^^^^^^^^^^^^^^^^^^^^^^
+
+**Pothos SDR**
+
+The Pothos data flow project uses SoapySDR for its SDR source and sink blocks.
+
+* Main Pothos project page: https://github.com/pothosware/pothos/wiki
+* Pothos SDR project page: https://github.com/pothosware/pothos-sdr/wiki
+
+**GNU Radio SDR**
+
+We are working on a vendor neutral gr-sdr component to mainline into GNU Radio.
+This will make it easy for GNU Radio developers to maintain the component,
+and vendors can continue updating modules and supporting new hardware.
