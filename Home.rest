@@ -44,7 +44,7 @@ Dependencies
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 SoapySDR itself has very few dependencies.
-To build SoapySDR, the only dependencies are a C++ compiler, CMake, and either Boost or C++11 support.
+To build SoapySDR, the only dependencies are a C++ compiler and CMake.
 However, individual vendor dependencies may vary widely.
 
 ^^^^^^^^^^^^^^^^^^^^^^^
