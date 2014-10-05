@@ -32,6 +32,7 @@ without getting lost in the details of a given device.
 SoapySDR supports SDR devices through runtime-loadable modules.
 This allows users to build and install device support against an existing SoapySDR installation
 without disturbing the existing installation or requiring recompilation of the platform.
+This allows vendors to maintain a SoapySDR module along with their driver build package.
 
 **Licence friendly**
 
@@ -48,17 +49,26 @@ To build SoapySDR, the only dependencies are a C++ compiler and CMake.
 However, individual vendor dependencies may vary widely.
 
 ^^^^^^^^^^^^^^^^^^^^^^^
+Long term goals
+^^^^^^^^^^^^^^^^^^^^^^^
+
+* Stabilize and release tagged version of SoapySDR API
+* Rehost SoapySDR on platform+vendor neutral project site
+* Mainline gr-sdr package thats stable for Gr developers
+* Help vendors to host support modules along with driver
+
+^^^^^^^^^^^^^^^^^^^^^^^
 Client libraries
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-**Pothos SDR**
+**Pothos SDR (under construction...)**
 
 The Pothos data flow project uses SoapySDR for its SDR source and sink blocks.
 
 * Main Pothos project page: https://github.com/pothosware/pothos/wiki
 * Pothos SDR project page: https://github.com/pothosware/pothos-sdr/wiki
 
-**GNU Radio SDR**
+**GNU Radio SDR (under construction...)**
 
 We are working on a vendor neutral gr-sdr component to mainline into GNU Radio.
 This will make it easy for GNU Radio developers to maintain the component,
