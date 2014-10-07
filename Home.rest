@@ -70,6 +70,8 @@ The Pothos data flow project uses SoapySDR for its SDR source and sink blocks.
 
 **GNU Radio SDR (under construction...)**
 
+* Work in progress: https://github.com/pothosware/gr-sdr
+
 We are working on a vendor neutral gr-sdr component to mainline into GNU Radio.
 This will make it easy for GNU Radio developers to maintain the component,
 and vendors can continue updating modules and supporting new hardware.
