@@ -36,9 +36,13 @@ This allows vendors to maintain a SoapySDR module along with their driver build 
 
 **Licence friendly**
 
-SoapySDR is released under a permissive free software license.
+The SoapySDR library is released under a permissive free software license.
 This makes SoapySDR applicable for both open-source projects and commercial uses.
 Regardless of SoapySDR licensing, we must always respect the licensing of platform and vendor software.
+
+*Note* - The vendor support modules available in the SoapySDR repository are licensed under the GPL.
+The build system will try to build and install these modules.
+The long-term goal is to host these modules externally with the vendor drivers.
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Dependencies
