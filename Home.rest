@@ -45,12 +45,35 @@ The build system will try to build and install these modules.
 The long-term goal is to host these modules externally with the vendor drivers.
 
 ^^^^^^^^^^^^^^^^^^^^^^^
-Dependencies
+Using SoapySDR
 ^^^^^^^^^^^^^^^^^^^^^^^
+
+**Dependencies**
 
 SoapySDR itself has very few dependencies.
 To build SoapySDR, the only dependencies are a C++ compiler and CMake.
 However, individual vendor dependencies may vary widely.
+
+**Client API**
+
+The client API is what users and platform maintainers write their code with to use a SDR device.
+SoapySDR offers a C++ API through the `SoapySDR::Device class`_,
+and a C API through the SoapySDRDevice C wrapper (in progress).
+
+.. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp  
+
+**Driver API**
+
+The driver API is what vendors write their hardware support modules with.
+The driver author creates discovery and factory functions for the `Registration API`_.
+To support hardware in SoapySDR, simply do the following:
+
+* write overloads for a custom `SoapySDR::Device class`_
+* write a discovery function to locate devices on the system
+* write a factory function to instantiate the device object
+* create a registration for the discovery and factory functions
+
+.. _`Registration API`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Registry.hpp 
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Long term goals
