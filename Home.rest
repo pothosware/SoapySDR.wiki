@@ -58,9 +58,10 @@ However, individual vendor dependencies may vary widely.
 
 The client API is what users and platform maintainers write their code with to use a SDR device.
 SoapySDR offers a C++ API through the `SoapySDR::Device class`_,
-and a C API through the SoapySDRDevice C wrapper (in progress).
+and a C API through the `SoapySDRDevice C API`_ wrapper.
 
-.. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp  
+.. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp
+.. _`SoapySDRDevice C API`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.h
 
 **Driver API**
 
