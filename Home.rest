@@ -15,6 +15,13 @@ With SoapySDR, you can instantiate, configure, and stream with an SDR device.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/soapy_sdr_info.png
 
+**Philosophy**
+
+There are a family of devices known as SDRs with RF frontends, ADCs, DACs, and a PC interface.
+The project goal is to support this general type of device known as SDR.
+SoapySDR is not intended to be a generalized hardware abstraction library.
+Doing so would be overwhelming and prevent the project from ever being released.
+
 **Vendor neutral**
 
 SoapySDR is not tied to any particular SDR hardware vendor.
@@ -75,6 +82,16 @@ To support hardware in SoapySDR, simply do the following:
 * create a registration for the discovery and factory functions
 
 .. _`Registration API`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Registry.hpp 
+
+**Feedback**
+
+SoapySDR is supposed to be a useful tool for vendors and users alike.
+And therefore we need your feedback, suggestions, and criticisms.
+Feel free to leave a ticket on the issue tracker,
+send an email to a public forum like `osmosdr list`_,
+or send me a private email josh at joshknows dot com.
+
+.. _`osmosdr list`: http://lists.osmocom.org/mailman/listinfo/osmocom-sdr
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Long term goals
