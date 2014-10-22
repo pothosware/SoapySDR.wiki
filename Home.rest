@@ -125,15 +125,6 @@ Client libraries
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 --------------------
-Pothos SDR
---------------------
-
-The Pothos data flow project uses SoapySDR for its SDR source and sink blocks.
-
-* Main Pothos project page: https://github.com/pothosware/pothos/wiki
-* Pothos SDR project page: https://github.com/pothosware/pothos-sdr/wiki
-
---------------------
 GNU Radio SDR
 --------------------
 
@@ -142,3 +133,14 @@ GNU Radio SDR
 We have created a vendor neutral gr-sdr component to mainline into GNU Radio.
 This will make it easy for GNU Radio developers to maintain the component,
 and vendors can continue updating modules and supporting new hardware.
+
+--------------------
+Pothos SDR
+--------------------
+
+The Pothos data flow project uses SoapySDR for its SDR source and sink blocks.
+
+* Main Pothos project page: https://github.com/pothosware/pothos/wiki
+* Pothos SDR project page: https://github.com/pothosware/pothos-sdr/wiki
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-sdr/images/sdr_blocks.png
