@@ -121,8 +121,14 @@ Long term goals
 * Help vendors to host support modules along with driver
 
 ^^^^^^^^^^^^^^^^^^^^^^^
-Client libraries
+Example platforms
 ^^^^^^^^^^^^^^^^^^^^^^^
+
+--------------------
+Your platform here
+--------------------
+
+Use SoapySDR to bring SDR support into your platform or application.
 
 --------------------
 GNU Radio SDR
