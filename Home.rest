@@ -4,7 +4,7 @@ Welcome to the SoapySDR project
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/soapy_sdr_logo.png
 
-*A fresh and clean vendor neutral and platform independent SDR support library*
+.. contents:: *A fresh and clean vendor neutral and platform independent SDR support library*
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Features
@@ -15,33 +15,43 @@ With SoapySDR, you can instantiate, configure, and stream with an SDR device.
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/SoapySDR/images/soapy_sdr_info.png
 
-**Philosophy**
+--------------------
+Philosophy
+--------------------
 
 There are a family of devices known as SDRs with RF frontends, ADCs, DACs, and a PC interface.
 The project goal is to support this general type of device known as SDR.
 SoapySDR is not intended to be a generalized hardware abstraction library.
 Doing so would be overwhelming and prevent the project from ever being released.
 
-**Vendor neutral**
+--------------------
+Vendor neutral
+--------------------
 
 SoapySDR is not tied to any particular SDR hardware vendor.
 We try to generalize the SoapySDR API to support most devices out there,
 while providing hooks for users to access vendor-specific funtionalities.
 
-**Platform independent**
+--------------------
+Platform independent
+--------------------
 
 SoapySDR is not specific to any particular SDR platform.
 We wrote SoapySDR to help platform creators interface with SDRs
 without getting lost in the details of a given device.
 
-**Modular architecture**
+--------------------
+Modular architecture
+--------------------
 
 SoapySDR supports SDR devices through runtime-loadable modules.
 This allows users to build and install device support against an existing SoapySDR installation
 without disturbing the existing installation or requiring recompilation of the platform.
 This allows vendors to maintain a SoapySDR module along with their driver build package.
 
-**Licence friendly**
+--------------------
+Licence friendly
+--------------------
 
 The SoapySDR library is released under a permissive free software license.
 This makes SoapySDR applicable for both open-source projects and commercial uses.
@@ -55,13 +65,17 @@ The long-term goal is to host these modules externally with the vendor drivers.
 Using SoapySDR
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-**Dependencies**
+--------------------
+Dependencies
+--------------------
 
 SoapySDR itself has very few dependencies.
 To build SoapySDR, the only dependencies are a C++ compiler and CMake.
 However, individual vendor dependencies may vary widely.
 
-**Client API**
+--------------------
+Client API
+--------------------
 
 The client API is what users and platform maintainers write their code with to use a SDR device.
 SoapySDR offers a C++ API through the `SoapySDR::Device class`_,
@@ -70,7 +84,9 @@ and a C API through the `SoapySDRDevice C API`_ wrapper.
 .. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp
 .. _`SoapySDRDevice C API`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.h
 
-**Driver API**
+--------------------
+Driver API
+--------------------
 
 The driver API is what vendors write their hardware support modules with.
 To support hardware in SoapySDR, simply do the following:
@@ -83,7 +99,9 @@ To support hardware in SoapySDR, simply do the following:
 
 .. _`ExampleDriver`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 
-**Feedback**
+--------------------
+Feedback
+--------------------
 
 SoapySDR is supposed to be a useful tool for vendors and users alike.
 And therefore we need your feedback, suggestions, and criticisms.
@@ -93,9 +111,9 @@ or send me a private email josh at joshknows dot com.
 
 .. _`osmosdr list`: http://lists.osmocom.org/mailman/listinfo/osmocom-sdr
 
-^^^^^^^^^^^^^^^^^^^^^^^
+--------------------
 Long term goals
-^^^^^^^^^^^^^^^^^^^^^^^
+--------------------
 
 * Stabilize and release tagged version of SoapySDR API
 * Rehost SoapySDR on platform+vendor neutral project site
@@ -106,14 +124,18 @@ Long term goals
 Client libraries
 ^^^^^^^^^^^^^^^^^^^^^^^
 
-**Pothos SDR**
+--------------------
+Pothos SDR
+--------------------
 
 The Pothos data flow project uses SoapySDR for its SDR source and sink blocks.
 
 * Main Pothos project page: https://github.com/pothosware/pothos/wiki
 * Pothos SDR project page: https://github.com/pothosware/pothos-sdr/wiki
 
-**GNU Radio SDR**
+--------------------
+GNU Radio SDR
+--------------------
 
 * Source and sink blocks: https://github.com/pothosware/gr-sdr/wiki
 
