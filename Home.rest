@@ -73,6 +73,7 @@ and a C API through the `SoapySDRDevice C API`_ wrapper.
 **Driver API**
 
 The driver API is what vendors write their hardware support modules with.
+The easiest way to get started is to copy the `ExampleDriver`_ into your project.
 The driver author creates discovery and factory functions for the `Registration API`_.
 To support hardware in SoapySDR, simply do the following:
 
@@ -81,7 +82,8 @@ To support hardware in SoapySDR, simply do the following:
 * write a factory function to instantiate the device object
 * create a registration for the discovery and factory functions
 
-.. _`Registration API`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Registry.hpp 
+.. _`Registration API`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Registry.hpp
+.. _`ExampleDriver`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 
 **Feedback**
 
