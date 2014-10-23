@@ -1,0 +1,31 @@
+--------------------------------------------
+Documentation
+--------------------------------------------
+
+* `SoapySDR header files`_
+* `Doxygen documentation`_
+
+.. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
+.. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/index.html
+
+--------------------------------------------
+Support Modules
+--------------------------------------------
+
+* `Example support module`_
+* `Osmo support module`_
+* `UHD support module`_
+
+.. _`Example support module`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
+.. _`Osmo support module`: https://github.com/pothosware/SoapySDR/tree/master/OsmoSupport
+.. _`UHD support module`: https://github.com/pothosware/SoapySDR/tree/master/UHDSupport
+
+--------------------------------------------
+Known Platforms
+--------------------------------------------
+
+* `Pothos SDR toolkit`_
+* `GNURadio SDR blocks`_
+
+.. _`Pothos SDR toolkit`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`GNURadio SDR blocks`: https://github.com/pothosware/gr-sdr/wiki
