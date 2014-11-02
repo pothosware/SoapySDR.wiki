@@ -72,17 +72,23 @@ Dependencies
 SoapySDR itself has very few dependencies.
 To build SoapySDR, the only dependencies are a C++ compiler and CMake.
 However, individual vendor dependencies may vary widely.
+Also, the `optional Python bindings`_ include some additional dependencies.
+
+.. _`optional Python bindings`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 
 --------------------
 Client API
 --------------------
 
 The client API is what users and platform maintainers write their code with to use a SDR device.
-SoapySDR offers a C++ API through the `SoapySDR::Device class`_,
-and a C API through the `SoapySDRDevice C API`_ wrapper.
+
+* SoapySDR offers a C++ API through the `SoapySDR::Device class`_
+* SoapySDR offers a C API through the `SoapySDRDevice C wrapper`_
+* SoapySDR offers a Python API through the `SoapySDR Python module`_
 
 .. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp
-.. _`SoapySDRDevice C API`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.h
+.. _`SoapySDRDevice C wrapper`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.h
+.. _`SoapySDR Python module`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 
 --------------------
 Driver API
