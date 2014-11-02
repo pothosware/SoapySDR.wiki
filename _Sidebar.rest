@@ -2,9 +2,11 @@
 Documentation
 --------------------------------------------
 
+* `FAQ`_
 * `SoapySDR header files`_
 * `Doxygen documentation`_
 
+.. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
 .. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
 .. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/index.html
 
