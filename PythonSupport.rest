@@ -22,7 +22,7 @@ To get the dependencies on a debian/ubuntu system:
     sudo apt-get install python-dev swig
 
 --------------------------
-Example
+Basic example
 --------------------------
 
 .. code-block:: python
@@ -65,20 +65,26 @@ Example
     sdr.deactivateStream(rxStream) #stop streaming
     sdr.closeStream(rxStream)
 
---------------------------
-API Differences
---------------------------
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Factory API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-**Factory:**
 The Device::make() and Device::unmake() factory functions are not used in Python.
 Rather, the Device constructor directly calls into the make() factory,
 and the Device destructor directly calls into unmake() for cleanup.
 In addition, there are no associated thread-safety issues because the factory calls are protected by a Python mutex.
 
-**Streaming:**
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Stream API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 The readStream() and writeStream() calls do not support C++'s return-by-reference.
 Therefore, any readback parameters are not passed into the associated calls.
 Rather, they are returned in the result object which contains
 the normal return code, output flags, and output timeNs.
 
-* Rather than a pointer array, the readStream() and writeStream() calls expect a list of numpy arrays for receive and transmit buffers.
+Rather than a pointer array, the readStream() and writeStream() calls
+expect a list of numpy arrays for the receive and transmit buffers.
+Notice that both calls support multiple channels; they must have a **list** of buffers, one per channel.
+Also, be careful about data types. In the example the stream was configured for complex float32,
+and we use the corresponding numpy data type: numpy.complex64.
