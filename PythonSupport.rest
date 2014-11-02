@@ -1,0 +1,22 @@
+============================================
+Python bindings for SoapySDR
+============================================
+
+The Python bindings for SoapySDR give the user access to the complete C++ API in Python.
+Because most of the API calls are identical to the C++ API,
+users should refer to the C++ headers and Doxygen for documentation.
+However, some calls have changed because of language differences.
+We will go over these calls in the examples below.
+
+--------------------------
+Dependencies
+--------------------------
+
+The Python bindings require SWIG and Python development files.
+We chose to use SWIG because it greatly simplified the developer effort required.
+To install the Python bindings, simply provide these dependencies before building SoapySDR.
+
+To get the dependencies on a debian/ubuntu system:
+::
+
+    sudo apt-get install python-dev swig
