@@ -45,8 +45,7 @@ And as always, this is a wiki, not legal advice, please consult a lawyer.
 How is this less complicated?
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-We arent trying to just make another library, another dependency for users to install.
-That would not be helpful.
+One API -- many devices. How many applications have duplicated the effort of wrapping up several vendor drives to gain support for that device? Thats tedious and difficult to maintain. Write your application with SoapySDR and automatically support all the devices.
 
 Currently we have a system where platforms are being burdened with the changes in hardware drivers,
 even when the actual APIs for dealing with these devices have not changed.
