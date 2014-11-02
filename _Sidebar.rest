@@ -1,3 +1,7 @@
+* `Home`_
+
+.. _`Home`: https://github.com/pothosware/SoapySDR/wiki
+
 --------------------------------------------
 Documentation
 --------------------------------------------
