@@ -25,7 +25,7 @@ To get the dependencies on a debian/ubuntu system:
 Example
 --------------------------
 
-::
+.. code-block:: python
 
     import SoapySDR
     from SoapySDR import * #SOAPY_SDR_* constants
@@ -36,8 +36,6 @@ Example
     for result in results: print(result)
 
     #create device instance
-    #Notice that we dont need to use Device.make.
-    #The constructor is the factory in Python.
     args = dict(driver="rtl")
     sdr = SoapySDR.Device(args)
 
@@ -46,6 +44,10 @@ Example
     print(sdr.listGains(SOAPY_SDR_RX, 0))
     freqs = sdr.getFrequencyRange(SOAPY_SDR_RX, 0)
     for freq in freqs: print(freq)
+
+    #apply settings
+    sdr.setSampleRate(SOAPY_SDR_RX, 0, 1e6)
+    sdr.setFrequency(SOAPY_SDR_RX, 0, 912.3e6)
 
     #setup a stream (complex floats)
     rxStream = sdr.setupStream(SOAPY_SDR_RX, "CF32")
@@ -62,3 +64,21 @@ Example
     #shutdown a stream
     sdr.deactivateStream(rxStream) #stop streaming
     sdr.closeStream(rxStream)
+
+--------------------------
+API Differences
+--------------------------
+
+**Factory:**
+The Device::make() and Device::unmake() factory functions are not used in Python.
+Rather, the Device constructor directly calls into the make() factory,
+and the Device destructor directly calls into unmake() for cleanup.
+In addition, there are no associated thread-safety issues because the factory calls are protected by a Python mutex.
+
+**Streaming:**
+The readStream() and writeStream() calls do not support C++'s return-by-reference.
+Therefore, any readback parameters are not passed into the associated calls.
+Rather, they are returned in the result object which contains
+the normal return code, output flags, and output timeNs.
+
+* Rather than a pointer array, the readStream() and writeStream() calls expect a list of numpy arrays for receive and transmit buffers.
