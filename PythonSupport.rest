@@ -58,9 +58,9 @@ Basic example
     buff = numpy.array([0]*1024, numpy.complex64) #create a receive buffer
     for i in range(10):
         sr = sdr.readStream(rxStream, [buff], len(buff))
-        print sr.ret #num samples or error code
-        print sr.flags #flags set by receive operation
-        print sr.timeNs #timestamp for receive buffer
+        print(sr.ret) #num samples or error code
+        print(sr.flags) #flags set by receive operation
+        print(sr.timeNs) #timestamp for receive buffer
 
     #shutdown a stream
     sdr.deactivateStream(rxStream) #stop streaming
