@@ -16,10 +16,17 @@ The Python bindings require SWIG and Python development files.
 We chose to use SWIG because it greatly simplified the developer effort required.
 To install the Python bindings, simply provide these dependencies before building SoapySDR.
 
-To get the dependencies on a debian/ubuntu system:
+**Debian/Ubuntu:**
 ::
 
     sudo apt-get install python-dev swig
+
+**Windows+MSVC:**
+
+* Install `Windows Python`_ and `swigwin`_ from prebuilt installers.
+
+.. _`Windows Python`: https://www.python.org/downloads/windows/
+.. _`swigwin`: http://www.swig.org/download.html
 
 --------------------------
 Basic example
