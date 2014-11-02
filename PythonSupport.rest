@@ -28,7 +28,7 @@ Basic example
 .. code-block:: python
 
     import SoapySDR
-    from SoapySDR import * #SOAPY_SDR_* constants
+    from SoapySDR import * #SOAPY_SDR_ constants
     import numpy #use numpy for buffers
 
     #enumerate devices
@@ -36,6 +36,7 @@ Basic example
     for result in results: print(result)
 
     #create device instance
+    #args can be user defined or from the enumeration result
     args = dict(driver="rtl")
     sdr = SoapySDR.Device(args)
 
@@ -43,7 +44,7 @@ Basic example
     print(sdr.listAntennas(SOAPY_SDR_RX, 0))
     print(sdr.listGains(SOAPY_SDR_RX, 0))
     freqs = sdr.getFrequencyRange(SOAPY_SDR_RX, 0)
-    for freq in freqs: print(freq)
+    for freqRange in freqs: print(freqRange)
 
     #apply settings
     sdr.setSampleRate(SOAPY_SDR_RX, 0, 1e6)
