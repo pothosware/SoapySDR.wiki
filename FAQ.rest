@@ -33,10 +33,10 @@ How does the licensing work?
 
 SoapySDR itself is under the `Boost software license`_ (a permissive BSD-style license).
 This means that anyone is free use the SoapySDR library in any application,
-platform, or hardware support module without restrictions.
+platform, or hardware support module without serious restrictions.
 However, as with **all** libraries,
 its possible to use SoapySDR with combinations of software that would be license incompatible.
-Please respect the licensing of all software that you use with SoapSDR.
+Please respect the licensing of all software that you use with SoapySDR.
 And as always, this is a wiki, not legal advice, please consult a lawyer. 
 
 .. _`Boost software license`: https://en.wikipedia.org/wiki/Boost_Software_License
