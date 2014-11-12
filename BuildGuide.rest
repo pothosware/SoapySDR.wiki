@@ -18,6 +18,9 @@ If those dependencies are not available, the component does not build.
 * Python dev and SWIG for python bindings
 * Numpy recommended for python bindings
 
+**Note:** The OsmoSDR support module builds against low-level vendor libraries, which must be installed prior.
+Checkout the GrOsmoSDR wiki page for a list of vendor libraries: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Ubuntu
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
