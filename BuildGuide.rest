@@ -16,6 +16,7 @@ If those dependencies are not available, the component does not build.
 * Boost for OsmoSDR devices support
 * Boost and UHD for UHD device support
 * Python dev and SWIG for python bindings
+* Numpy recommended for python bindings
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Ubuntu
