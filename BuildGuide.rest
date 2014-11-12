@@ -1,0 +1,103 @@
+.. contents:: Build guide table of contents
+
+-------------------------------------------------------------------------
+Get the dependencies
+-------------------------------------------------------------------------
+
+The main SoapySDR library really only requires CMake and a compiler.
+Additional components require additional dependencies.
+If those dependencies are not available, the component does not build.
+
+* CMake
+* C++ compiler
+
+**Optional depedencies**
+
+* Boost for OsmoSDR devices support
+* Boost and UHD for UHD device support
+* Python dev and SWIG for python bindings
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Ubuntu
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: http://i.imgur.com/rzuCBUr.png
+
+Recommended apt-get install instructions for Ubuntu:
+::
+
+    sudo apt-get install \
+        cmake g++ \
+        libpython-dev python-numpy swig \
+        libboost-dev
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Windows
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: http://i.imgur.com/YAu30uL.png
+
+* CMake - http://www.cmake.org/cmake/resources/software.html
+* Visual studio 2010 or later
+
+*Optional dependencies based on your needs:*
+
+* Python (2.7 and up) - https://www.python.org/downloads/windows/
+* Numpy (must match python version) - http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
+* Swigwin - www.swig.org/download.html
+
+-------------------------------------------------------------------------
+Get the source code
+-------------------------------------------------------------------------
+
+.. image:: http://i.imgur.com/YImPftq.png
+
+::
+
+    git clone https://github.com/pothosware/SoapySDR.git
+    cd SoapySDR
+    git submodule init #needed for osmo and uhd support
+    git submodule update
+
+    -- UPDATING FROM EXISTING CHECKOUT --
+
+    cd SoapySDR
+    git pull origin master
+    git submodule update
+
+----
+
+------------------------------------------------------------------------
+Build and install
+------------------------------------------------------------------------
+
+.. image:: http://i.imgur.com/n7WReFx.png
+
+^^^^^^^^^^^^^^^^^^^^^^^^^
+Unix instructions
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+::
+
+    mkdir build
+    cd build
+    cmake ..
+    make -j4
+    sudo make install
+    sudo ldconfig #needed on debian systems
+    SoapySDRUtil --info
+
+^^^^^^^^^^^^^^^^^^^^^^^^^
+Windows instructions
+^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: https://developer.valvesoftware.com/w/images/6/6a/Visual_studio_logo.png
+
+After configuring with CMake open a Visual studio development terminal and run:
+::
+
+    cmake --build my_build_dir --config Release
+    cmake --build my_build_dir --config Release --target install
+
+* add C:\\Program Files\\SoapySDR to the %PATH%
+* open cmd and run SoapySDRUtil.exe --info
