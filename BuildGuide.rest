@@ -105,3 +105,12 @@ After configuring with CMake open a Visual studio development terminal and run:
 
 * add C:\\Program Files\\SoapySDR to the %PATH%
 * open cmd and run SoapySDRUtil.exe --info
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Environment variables
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The SoapySDR library needs to know its installation path.
+The library is compiled with the CMAKE_INSTALL_PREFIX as the default search path for modules.
+However, if the library is installed to a different location other than the one it was configured with,
+the SOAPY_SDR_ROOT environment variable can be set to reflect the new installation path.
