@@ -113,9 +113,10 @@ SoapySDR is supposed to be a useful tool for vendors and users alike.
 And therefore we need your feedback, suggestions, and criticisms.
 Feel free to leave a ticket on the issue tracker,
 send an email to a public forum like `osmosdr list`_,
-or send me a private email josh at joshknows dot com.
+or the `Pothos users' group`_.
 
 .. _`osmosdr list`: http://lists.osmocom.org/mailman/listinfo/osmocom-sdr
+.. _`Pothos users' group`: https://github.com/pothosware/pothos/wiki/Support
 
 --------------------
 Long term goals
