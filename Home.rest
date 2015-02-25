@@ -123,15 +123,6 @@ or the `Pothos users' group`_.
 .. _`osmosdr list`: http://lists.osmocom.org/mailman/listinfo/osmocom-sdr
 .. _`Pothos users' group`: https://github.com/pothosware/pothos/wiki/Support
 
---------------------
-Long term goals
---------------------
-
-* Stabilize and release tagged version of SoapySDR API
-* Rehost SoapySDR on platform+vendor neutral project site
-* Mainline gr-sdr package thats stable for Gr developers
-* Help vendors to host support modules along with driver
-
 ^^^^^^^^^^^^^^^^^^^^^^^
 Example platforms
 ^^^^^^^^^^^^^^^^^^^^^^^
