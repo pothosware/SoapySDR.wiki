@@ -34,7 +34,7 @@ Support Modules
 .. _`Osmo support module`: https://github.com/pothosware/SoapySDR/tree/master/OsmoSupport
 .. _`NovenaRF support module`: https://github.com/myriadrf/Novena-RF/tree/master/driver/host
 .. _`EVB7 support module`: https://github.com/myriadrf/LMS7002M-driver/tree/master/evb7
-.. _`UHD support module`: https://github.com/pothosware/SoapySDR/blob/master/OsmoSupport/UHDSupport.cpp
+.. _`UHD support module`: https://github.com/pothosware/SoapySDR/blob/master/UHDSupport
 
 --------------------------------------------
 Known Platforms
