@@ -48,7 +48,7 @@ Windows
 
 * Python (2.7 and up) - https://www.python.org/downloads/windows/
 * Numpy (must match python version) - http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
-* Swigwin - www.swig.org/download.html
+* Swigwin - http://www.swig.org/download.html
 
 -------------------------------------------------------------------------
 Get the source code
@@ -97,13 +97,34 @@ Windows instructions
 
 .. image:: https://developer.valvesoftware.com/w/images/6/6a/Visual_studio_logo.png
 
-After configuring with CMake open a Visual studio development terminal and run:
+The first step is to configure the project with CMake. This can be done with the cmake command line utility, however we will discuss configuring using the graphical CMake application. Launch CMake from the start menu, specify the source directory and choose a location for the binaries. Click configure and select the correct version of the visual studio compiler.
+
+.. image:: http://i.imgur.com/nbIADom.png
+
+The project should complete configuration successfully.
+However you will notice a lot of verbose concerning other libraries and dependencies.
+These are optional dependencies based on the user's needs.
+If you are interested in a particular component,
+you must tell CMake how to find the libraries and headers for its dependencies.
+When finished configuring optional components, click generate. Visual studio project files will be generated.
+
+The next step is to build and install the generated project.
+The project can be built in a variety of ways,
+using MSBuild and opening the project in the Visual studio environment.
+In this tutorial, we will invoke cmake within a Visual studio terminal to build and install the project.
+
+.. image:: http://i.imgur.com/zg6tnVD.png
+
+Find the shortcut to the Visual studio cross tools command prompt and execute the following commands:
 ::
 
     cmake --build my_build_dir --config Release
     cmake --build my_build_dir --config Release --target install
 
-* add C:\\Program Files\\SoapySDR to the %PATH%
+After installation, complete the setup by adding Soapy SDR to the system path,
+and invoke the command line utility for a quick sanity check.
+
+* add C:\\Program Files\\SoapySDR\\bin to the %PATH%
 * open cmd and run SoapySDRUtil.exe --info
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
