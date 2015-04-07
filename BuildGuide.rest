@@ -33,7 +33,7 @@ Recommended apt-get install instructions for Ubuntu:
     sudo apt-get install \
         cmake g++ \
         libpython-dev python-numpy swig \
-        libboost-dev
+        libboost-all-dev
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows
