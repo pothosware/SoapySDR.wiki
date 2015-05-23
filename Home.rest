@@ -82,6 +82,16 @@ Also, the `optional Python bindings`_ include some additional dependencies.
 .. _`optional Python bindings`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 
 --------------------
+Build + install
+--------------------
+
+* Soapy SDR Binaries for your system may available with the `Pothos downloads`_.
+* Or follow the `build guide`_ to compile and install Soapy SDR from source.
+
+.. _`Pothos downloads`: https://github.com/pothosware/pothos/wiki/Downloads
+.. _`build guide`: https://github.com/pothosware/SoapySDR/wiki/BuildGuide
+
+--------------------
 Client API
 --------------------
 
@@ -122,15 +132,6 @@ or the `Pothos users' group`_.
 
 .. _`osmosdr list`: http://lists.osmocom.org/mailman/listinfo/osmocom-sdr
 .. _`Pothos users' group`: https://github.com/pothosware/pothos/wiki/Support
-
-^^^^^^^^^^^^^^^^^^^^^^^
-Build + install
-^^^^^^^^^^^^^^^^^^^^^^^
-
-* Soapy SDR Binaries for your system may available with the Pothos downloads:
-  https://github.com/pothosware/pothos/wiki/Downloads
-* Or follow the build guide to install Soapy SDR from source:
-  https://github.com/pothosware/SoapySDR/wiki/BuildGuide
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Example platforms
