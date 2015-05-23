@@ -124,6 +124,15 @@ or the `Pothos users' group`_.
 .. _`Pothos users' group`: https://github.com/pothosware/pothos/wiki/Support
 
 ^^^^^^^^^^^^^^^^^^^^^^^
+Build + install
+^^^^^^^^^^^^^^^^^^^^^^^
+
+* Soapy SDR Binaries for your system may available with the Pothos downloads:
+  https://github.com/pothosware/pothos/wiki/Downloads
+* Or follow the build guide to install Soapy SDR from source:
+  https://github.com/pothosware/SoapySDR/wiki/BuildGuide
+
+^^^^^^^^^^^^^^^^^^^^^^^
 Example platforms
 ^^^^^^^^^^^^^^^^^^^^^^^
 
