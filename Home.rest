@@ -82,7 +82,7 @@ Also, the `optional Python bindings`_ include some additional dependencies.
 .. _`optional Python bindings`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 
 --------------------
-Build + install
+Installation
 --------------------
 
 * Soapy SDR Binaries for your system may available with the `Pothos downloads`_.
