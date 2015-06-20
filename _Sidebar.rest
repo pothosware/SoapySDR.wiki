@@ -41,7 +41,7 @@ Support Modules
 .. _`BladeRF support module`: https://github.com/pothosware/SoapyBladeRF
 
 --------------------------------------------
-Known Platforms
+Example Platforms
 --------------------------------------------
 
 * `Pothos SDR toolkit`_
