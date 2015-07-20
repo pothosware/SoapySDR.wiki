@@ -31,9 +31,9 @@ so we wouldn't necessarily know about it.
 Does the OsmoSDR plugin require GNU Radio?
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-No, the osmosdr plugin uses a small shim directory of GNU Radio headers to avoid this depdency.
+No, the osmosdr plugin uses a small shim directory of GNU Radio headers to avoid this dependency.
 
-* https://github.com/pothosware/SoapySDR/tree/master/OsmoSupport/compat
+* https://github.com/pothosware/SoapyOsmo/tree/master/compat
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 How does the licensing work?
