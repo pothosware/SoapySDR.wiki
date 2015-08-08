@@ -56,6 +56,7 @@ Get the source code
 
 .. image:: http://i.imgur.com/YImPftq.png
 
+**First time repository clone from git**
 ::
 
     git clone https://github.com/pothosware/SoapySDR.git
@@ -63,7 +64,9 @@ Get the source code
     git submodule init #needed for osmo and uhd support
     git submodule update
 
-    -- UPDATING FROM EXISTING CHECKOUT --
+
+**Update from an existing checkout**
+::
 
     cd SoapySDR
     git pull origin master
