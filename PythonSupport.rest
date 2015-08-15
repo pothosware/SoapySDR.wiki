@@ -75,6 +75,12 @@ Basic example
     sdr.deactivateStream(rxStream) #stop streaming
     sdr.closeStream(rxStream)
 
+--------------------------
+More examples
+--------------------------
+
+* https://github.com/pothosware/SoapySDR/tree/master/python/apps
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Factory API
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
