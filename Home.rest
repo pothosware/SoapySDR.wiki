@@ -62,6 +62,19 @@ The SoapySDR library is released under a permissive free software license.
 This makes SoapySDR applicable for both open-source projects and commercial uses.
 Regardless of SoapySDR licensing, please respect the licensing of platform and vendor software.
 
+--------------------
+Remote access
+--------------------
+
+Use any SoapySDR supported device transparently over a local network link.
+The remote support feature can turn any SDR into a network peripheral,
+to work around software-related issues,
+to share a device among multiple computers,
+or to ease embedded device development.
+Learn more on the `remote access wiki`_.
+
+.. _`remote access wiki`: https://github.com/pothosware/SoapyRemote/wiki
+
 ^^^^^^^^^^^^^^^^^^^^^^^
 Using SoapySDR
 ^^^^^^^^^^^^^^^^^^^^^^^
