@@ -27,6 +27,7 @@ Support Modules
 --------------------------------------------
 
 * `Example support module`_
+* `Remote access support`_
 * `Osmo support module`_
 * `NovenaRF support module`_
 * `EVB7 support module`_
@@ -34,6 +35,7 @@ Support Modules
 * `BladeRF support module`_
 
 .. _`Example support module`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
+.. _`Remote access support`: https://github.com/pothosware/SoapyRemote/wiki
 .. _`Osmo support module`: https://github.com/pothosware/SoapyOsmo/wiki
 .. _`NovenaRF support module`: https://github.com/myriadrf/Novena-RF/tree/master/driver/host
 .. _`EVB7 support module`: https://github.com/myriadrf/LMS7002M-driver/tree/master/evb7
