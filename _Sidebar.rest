@@ -1,9 +1,11 @@
-* `Home`_
+* `Pothos Home`_
+* `Soapy Home`_
 
-.. _`Home`: https://github.com/pothosware/SoapySDR/wiki
+.. _`Pothos Home`: https://github.com/pothosware/pothos/wiki
+.. _`Soapy Home`: https://github.com/pothosware/SoapySDR/wiki
 
 --------------------------------------------
-Documentation
+Resources
 --------------------------------------------
 
 * `FAQ`_
@@ -13,6 +15,7 @@ Documentation
 * `SoapySDR header files`_
 * `Doxygen documentation`_
 * `Python binding support`_
+* `Pothos SDR Tutorial`_
 
 .. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
 .. _`Downloads`: https://github.com/pothosware/pothos/wiki/Downloads
@@ -21,6 +24,7 @@ Documentation
 .. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
 .. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/index.html
 .. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
+.. _`Pothos SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
 
 --------------------------------------------
 Support Modules
