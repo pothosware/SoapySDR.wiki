@@ -37,6 +37,8 @@ Support Modules
 * `EVB7 support module`_
 * `UHD support module`_
 * `BladeRF support module`_
+* `RTL-SDR support module`_
+* `SDR Play support module`_
 
 .. _`Example support module`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access support`: https://github.com/pothosware/SoapyRemote/wiki
@@ -45,6 +47,8 @@ Support Modules
 .. _`EVB7 support module`: https://github.com/myriadrf/LMS7002M-driver/tree/master/evb7
 .. _`UHD support module`: https://github.com/pothosware/SoapyUHD/wiki
 .. _`BladeRF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
+.. _`RTL-SDR support module`: https://github.com/pothosware/SoapyRTLSDR/wiki
+.. _`SDR Play support module`: https://github.com/pothosware/SoapySDRPlay/wiki
 
 --------------------------------------------
 Example Platforms
