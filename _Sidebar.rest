@@ -36,7 +36,8 @@ Support Modules
 * `NovenaRF support module`_
 * `EVB7 support module`_
 * `UHD support module`_
-* `BladeRF support module`_
+* `Blade RF support module`_
+* `Hack RF support module`_
 * `RTL-SDR support module`_
 * `SDR Play support module`_
 
@@ -46,7 +47,8 @@ Support Modules
 .. _`NovenaRF support module`: https://github.com/myriadrf/Novena-RF/tree/master/driver/host
 .. _`EVB7 support module`: https://github.com/myriadrf/LMS7002M-driver/tree/master/evb7
 .. _`UHD support module`: https://github.com/pothosware/SoapyUHD/wiki
-.. _`BladeRF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
+.. _`Blade RF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
+.. _`Hack RF support module`: https://github.com/pothosware/SoapyHackRF/wiki
 .. _`RTL-SDR support module`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`SDR Play support module`: https://github.com/pothosware/SoapySDRPlay/wiki
 
