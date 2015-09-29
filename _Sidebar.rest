@@ -57,11 +57,11 @@ Platforms
 --------------------------------------------
 
 * `Pothos SDR`_
-* `CubicSDR`_
+* `Cubic SDR`_
 * `GNURadio blocks`_
 * `Osmocom blocks`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`Cubic SDR`: http://cubicsdr.com/
 .. _`GNURadio blocks`: https://github.com/pothosware/gr-sdr/wiki
 .. _`Osmocom blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
-.. _`CubicSDR`: http://cubicsdr.com/
