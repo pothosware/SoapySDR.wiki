@@ -27,37 +27,41 @@ Resources
 .. _`Pothos SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
 
 --------------------------------------------
-Support Modules
+Modules
 --------------------------------------------
 
-* `Example support module`_
-* `Remote access support`_
-* `Osmo support module`_
-* `NovenaRF support module`_
-* `EVB7 support module`_
-* `UHD support module`_
-* `Blade RF support module`_
-* `Hack RF support module`_
-* `RTL-SDR support module`_
-* `SDR Play support module`_
+* `Example support`_
+* `Remote access`_
+* `Osmo support`_
+* `NovenaRF support`_
+* `EVB7 support`_
+* `UHD support`_
+* `Blade RF support`_
+* `Hack RF support`_
+* `RTL-SDR support`_
+* `SDR Play support`_
 
-.. _`Example support module`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
-.. _`Remote access support`: https://github.com/pothosware/SoapyRemote/wiki
-.. _`Osmo support module`: https://github.com/pothosware/SoapyOsmo/wiki
-.. _`NovenaRF support module`: https://github.com/myriadrf/Novena-RF/tree/master/driver/host
-.. _`EVB7 support module`: https://github.com/myriadrf/LMS7002M-driver/tree/master/evb7
-.. _`UHD support module`: https://github.com/pothosware/SoapyUHD/wiki
-.. _`Blade RF support module`: https://github.com/pothosware/SoapyBladeRF/wiki
-.. _`Hack RF support module`: https://github.com/pothosware/SoapyHackRF/wiki
-.. _`RTL-SDR support module`: https://github.com/pothosware/SoapyRTLSDR/wiki
-.. _`SDR Play support module`: https://github.com/pothosware/SoapySDRPlay/wiki
+.. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
+.. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
+.. _`Osmo support`: https://github.com/pothosware/SoapyOsmo/wiki
+.. _`NovenaRF support`: https://github.com/myriadrf/Novena-RF/tree/master/driver/host
+.. _`EVB7 support`: https://github.com/myriadrf/LMS7002M-driver/tree/master/evb7
+.. _`UHD support`: https://github.com/pothosware/SoapyUHD/wiki
+.. _`Blade RF support`: https://github.com/pothosware/SoapyBladeRF/wiki
+.. _`Hack RF support`: https://github.com/pothosware/SoapyHackRF/wiki
+.. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
+.. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
 
 --------------------------------------------
-Example Platforms
+Platforms
 --------------------------------------------
 
-* `Pothos SDR toolkit`_
-* `GNURadio SDR blocks`_
+* `Pothos SDR`_
+* `CubicSDR`_
+* `GNURadio blocks`_
+* `Osmocom blocks`_
 
-.. _`Pothos SDR toolkit`: https://github.com/pothosware/pothos-sdr/wiki
-.. _`GNURadio SDR blocks`: https://github.com/pothosware/gr-sdr/wiki
+.. _`Pothos SDR`: https://github.com/pothosware/pothos-sdr/wiki
+.. _`GNURadio blocks`: https://github.com/pothosware/gr-sdr/wiki
+.. _`Osmocom blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
+.. _`CubicSDR`: http://cubicsdr.com/
