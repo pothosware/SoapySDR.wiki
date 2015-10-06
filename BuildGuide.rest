@@ -44,6 +44,19 @@ Windows
 * Numpy (must match python version) - http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
 * Swigwin - http://www.swig.org/download.html
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSX
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. image:: http://i.imgur.com/gLxShgE.jpg
+
+* XCode command line tools (clang, gcc, g++)
+
+Homebrew install dependencies:
+::
+
+    brew install cmake swig
+
 -------------------------------------------------------------------------
 Get the source code
 -------------------------------------------------------------------------
