@@ -22,7 +22,7 @@ Resources
 .. _`Build guide`: https://github.com/pothosware/SoapySDR/wiki/BuildGuide
 .. _`Users' group`: https://github.com/pothosware/pothos/wiki/Support
 .. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
-.. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/index.html
+.. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
 .. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 .. _`Pothos SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
 
