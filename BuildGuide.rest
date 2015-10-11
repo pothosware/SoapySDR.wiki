@@ -50,12 +50,8 @@ OSX
 
 .. image:: http://i.imgur.com/gLxShgE.jpg
 
-* XCode command line tools (clang, gcc, g++)
-
-Homebrew install dependencies:
-::
-
-    brew install cmake swig
+All dependencies and Pothos software can be installed with ease using our Homebrew tap:
+https://github.com/pothosware/homebrew-pothos/wiki
 
 -------------------------------------------------------------------------
 Get the source code
