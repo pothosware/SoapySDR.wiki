@@ -50,8 +50,10 @@ OSX
 
 .. image:: http://i.imgur.com/gLxShgE.jpg
 
-All dependencies and Pothos software can be installed with ease using our Homebrew tap:
-https://github.com/pothosware/homebrew-pothos/wiki
+Install SoapySDR, various support modules, and dependencies
+with a few simple commands using the `Pothos Homebrew tap`_.
+
+.. _`Pothos Homebrew tap`: https://github.com/pothosware/homebrew-pothos/wiki
 
 -------------------------------------------------------------------------
 Get the source code
