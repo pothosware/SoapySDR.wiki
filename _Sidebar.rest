@@ -40,6 +40,7 @@ Modules
 * `Hack RF support`_
 * `RTL-SDR support`_
 * `SDR Play support`_
+* `Red Pitaya support`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -51,6 +52,7 @@ Modules
 .. _`Hack RF support`: https://github.com/pothosware/SoapyHackRF/wiki
 .. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
+.. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
 
 --------------------------------------------
 Platforms
