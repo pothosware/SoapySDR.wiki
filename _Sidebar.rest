@@ -32,6 +32,7 @@ Modules
 
 * `Example support`_
 * `Remote access`_
+* `Audio devices`_
 * `Osmo support`_
 * `NovenaRF support`_
 * `EVB7 support`_
@@ -41,10 +42,10 @@ Modules
 * `RTL-SDR support`_
 * `SDR Play support`_
 * `Red Pitaya support`_
-* `Audio devices`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
+.. _`Audio devices`: https://github.com/pothosware/SoapyAudio/wiki
 .. _`Osmo support`: https://github.com/pothosware/SoapyOsmo/wiki
 .. _`NovenaRF support`: https://github.com/myriadrf/Novena-RF/tree/master/driver/host
 .. _`EVB7 support`: https://github.com/myriadrf/LMS7002M-driver/tree/master/evb7
@@ -54,7 +55,6 @@ Modules
 .. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
-.. _`Audio devices`: https://github.com/pothosware/SoapyAudio/wiki
 
 --------------------------------------------
 Platforms
