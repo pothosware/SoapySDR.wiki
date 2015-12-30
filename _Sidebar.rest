@@ -41,6 +41,7 @@ Modules
 * `RTL-SDR support`_
 * `SDR Play support`_
 * `Red Pitaya support`_
+* `Audio devices`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -53,6 +54,7 @@ Modules
 .. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
+.. _`Audio devices`: https://github.com/pothosware/SoapyAudio/wiki
 
 --------------------------------------------
 Platforms
