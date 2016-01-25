@@ -53,7 +53,8 @@ OSX
 **Step 1)** Install Xcode Command Line Tools: https://railsapps.github.io/xcode-command-line-tools.html
 
 **Step 2)** Install SoapySDR, various support modules, and dependencies
-with a few simple commands using the `Pothos Homebrew tap`_.
+with a few simple commands using the `Pothos Homebrew tap`_
+or follow the instructions below to build from source.
 
 .. _`Pothos Homebrew tap`: https://github.com/pothosware/homebrew-pothos/wiki
 
