@@ -9,7 +9,6 @@ Resources
 --------------------------------------------
 
 * `FAQ`_
-* `Downloads`_
 * `Build guide`_
 * `Users' group`_
 * `SoapySDR header files`_
@@ -18,13 +17,28 @@ Resources
 * `Pothos SDR Tutorial`_
 
 .. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
-.. _`Downloads`: https://github.com/pothosware/pothos/wiki/Downloads
 .. _`Build guide`: https://github.com/pothosware/SoapySDR/wiki/BuildGuide
 .. _`Users' group`: https://github.com/pothosware/pothos/wiki/Support
 .. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
 .. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
 .. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 .. _`Pothos SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
+
+-----------------------------------------------------------------
+Downloads
+-----------------------------------------------------------------
+
+* `Downloads`_
+* `Windows`_
+* `OSX`_
+* `Ubuntu`_
+* `OpenSUSE`_
+
+.. _`Downloads`: https://github.com/pothosware/pothos/wiki/Downloads
+.. _`Ubuntu`: https://github.com/pothosware/pothos/wiki/Ubuntu
+.. _`Windows`: https://github.com/pothosware/PothosSDR/wiki
+.. _`OSX`: https://github.com/pothosware/homebrew-pothos/wiki
+.. _`OpenSUSE`: https://build.opensuse.org/project/show/home:mnhauke:sdr
 
 --------------------------------------------
 Modules
