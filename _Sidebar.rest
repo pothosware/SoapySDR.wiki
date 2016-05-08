@@ -57,6 +57,7 @@ Modules
 * `SDR Play support`_
 * `Red Pitaya support`_
 * `Lime Suite support`_
+* `S9C-ExtIO support`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -71,6 +72,7 @@ Modules
 .. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
 .. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/src/SoapyLMS7
+.. _`S9C-ExtIO support`: https://github.com/jocover/SoapyS9C-ExtIO
 
 --------------------------------------------
 Platforms
