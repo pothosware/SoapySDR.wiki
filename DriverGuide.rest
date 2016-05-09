@@ -103,7 +103,7 @@ and always respect the specified timeout.
 If your stream operates on underlying bounded buffers, then its best to implement ``getStreamMTU()``.
 Some SDR applications use this value to optimize the transfer sizes.
 
-The ``getStreamFormats()` and ``getNativeStreamFormat()`` calls are optional. However, they provide useful hints and using SoapyRemote, and are very straightforward to implement.
+The ``getStreamFormats()`` and ``getNativeStreamFormat()`` calls are optional. However, they provide useful hints and using SoapyRemote, and are very straightforward to implement.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Direct buffer access API
