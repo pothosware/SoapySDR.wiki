@@ -117,3 +117,72 @@ and chiefly it is used by C and C++ API users.
 The buffer API is mentioned here, because if these calls are applicable to your device,
 you may want to implement them, and then implement the read/writeStream() calls on top of the buffer API.
 Several devices do this: SoapyRTLSDR, SoapyHackRF, SoapyEVB7.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Antenna API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Implement ``listAntennas()`` and ``setAntenna()`` for all available RF frontend switches.
+Some devices have no configurable RF switching and do not implement these calls.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Frontend corrections API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Corrections are completely optional and board specific.
+Adding corrections hooks can be useful for python-based calibration apps.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Gain API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Implement ``listGains()``, ``setGain(dir, chan, name, value)``, and ``getGainRange(dir, chan, name)``
+for every amplification and attenuation element used in the specified channel. Units are in dB.
+
+The ``setGain(dir, chan, value)`` variant attempts to set an overall gain across all elements in the channel.
+Overload this variant as well to implement a preferable distribution method.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Frequency API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Implement ``setFrequency(dir, chan, name, frequency, args)``, ``listFrequencies()``, and ``getFrequencyRange(dir, chan, name)`` for every tunable element used in the specified channel. Units are in Hz.
+Many devices will use "RF" for the tunable LO in the RF front-end, and "BB" for a CORDIC in the digital baseband.
+
+The ``setFrequency(dir, chan, frequency)`` variant attempts to set the overall frequency of the channel by tuning all elements. Overload this variant as well to implement a preferable distribution method.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Sample Rate API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The ``setSampleRate()`` call is a requirement. We also recommend implementing ``listSampleRates()``.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Bandwidth API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This section only applies if your device has configurable filters.
+If so, implement ``setBandwidth()``, and ``getBandwidthRange()`` is recommended.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Clocking API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This section only applies if your device has configurable clocking.
+Implement ``setMasterClockRate()`` to support configurable clock rates.
+Implement ``listClockSources()`` and ``setClockSource()`` for selecting from multiple clock sources such as external references and TCXOs.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Time API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This section only applies if your device supports time synchronization.
+Implement ``hasHardwareTime()``, ``getHardwareTime()``, and ``setHardwareTime()`` for the device's hardware timestamp.
+Implement ``listTimeSources()`` and ``setTimeSource()`` for selecting from multiple timestamp synchronization sources.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Sensor API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The sensor API support arbitrary readback for status monitoring purposes like RSSI indicator and reference locked.
+Implement ``listSensors()``, ``getSensorInfo()``, and ``readSensor()`` for every supported sensor source.
