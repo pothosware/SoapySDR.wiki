@@ -10,6 +10,7 @@ Resources
 
 * `FAQ`_
 * `Build guide`_
+* `Driver guide`_
 * `Users' group`_
 * `SoapySDR header files`_
 * `Doxygen documentation`_
@@ -18,6 +19,7 @@ Resources
 
 .. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
 .. _`Build guide`: https://github.com/pothosware/SoapySDR/wiki/BuildGuide
+.. _`Driver guide`: https://github.com/pothosware/SoapySDR/wiki/DriverGuide
 .. _`Users' group`: https://github.com/pothosware/pothos/wiki/Support
 .. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
 .. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
