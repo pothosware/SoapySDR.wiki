@@ -1,0 +1,29 @@
+.. contents:: Driver guide table of contents
+
+-------------------------------------------------------------------------
+Boiler plate driver example
+-------------------------------------------------------------------------
+
+The driver API is what vendors write their hardware support modules with.
+To support hardware in SoapySDR, simply do the following:
+
+* Copy the `ExampleDriver`_ into your devices's build tree
+* Rename the "MyDevice" files and classes for your product
+* Implement overloads for a custom `SoapySDR::Device class`_
+
+  * **Which overloads?** See SDR application support section below
+
+* Implement the discovery function to locate devices on the system
+* Implement the factory function to instantiate the device object
+
+.. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp
+.. _`ExampleDriver`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
+
+-------------------------------------------------------------------------
+SDR application support
+-------------------------------------------------------------------------
+
+This section describes the necessary calls needed for creating drivers for SDR applications.
+Developers should overload these calls when creating hardware support modules
+to ensure that most SDR applications will be able to function properly.
+
