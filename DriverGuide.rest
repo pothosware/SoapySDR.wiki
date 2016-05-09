@@ -69,4 +69,51 @@ SDR application support
 This section describes the necessary calls needed for creating drivers for SDR applications.
 Developers should overload these calls when creating hardware support modules
 to ensure that most SDR applications will be able to function properly.
+The organization below follows the same listing of API calls found in `Device.hpp`_.
 
+.. _`Device.hpp`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Identification API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Fill in ``getDriverKey()`` and ``getHardwareKey()``. These are simply string identifiers that applications may use to identify the driver and hardware to take device-specific actions.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Channels API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Implement ``getNumChannels()`` and ``getFullDuplex()``.
+You may also choose to implement ``setFrontendMapping()`` if your device supports configurable mappings between the RF frontend and the DSP units.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Stream API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Implement ``setupStream()``, ``closeStream()``, ``activateStream()``, ``deactivateStream()``.
+Typically setup/close should handle lengthy allocation and cleanup procedures,
+while activate/deactivate may be called multiple times and should be lightweight on and off switches.
+In addition, activate also supports hooks for boards with timestamp and burst controls.
+Most streams should support the "CF32" (complex floats) and "CS16" (complex shorts) formats.
+
+Implement ``readStream()`` and ``writeStream()`` based on device support for transmit and/or receive.
+For best results, never return more than the specified number of input elements,
+and always respect the specified timeout.
+
+If your stream operates on underlying bounded buffers, then its best to implement ``getStreamMTU()``.
+Some SDR applications use this value to optimize the transfer sizes.
+
+The ``getStreamFormats()` and ``getNativeStreamFormat()`` calls are optional. However, they provide useful hints and using SoapyRemote, and are very straightforward to implement.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Direct buffer access API
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+This entire section is optional.
+The direct buffer access API is an alternative to read/writeStream()
+that gives the caller direct access to DMA buffers (rather than passing in user buffers).
+Is not consistently implemented across all devices,
+and chiefly it is used by C and C++ API users.
+The buffer API is mentioned here, because if these calls are applicable to your device,
+you may want to implement them, and then implement the read/writeStream() calls on top of the buffer API.
+Several devices do this: SoapyRTLSDR, SoapyHackRF, SoapyEVB7.
