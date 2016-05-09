@@ -119,6 +119,7 @@ Driver API
 --------------------
 
 The driver API is what vendors write their hardware support modules with.
+See the `Driver Guide`_ for more details.
 To support hardware in SoapySDR, simply do the following:
 
 * Copy the `ExampleDriver`_ into your devices's build tree
@@ -127,6 +128,7 @@ To support hardware in SoapySDR, simply do the following:
 * Implement the discovery function to locate devices on the system
 * Implement the factory function to instantiate the device object
 
+.. _`Driver Guide`: https://github.com/pothosware/SoapySDR/wiki/DriverGuide
 .. _`ExampleDriver`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 
 --------------------
