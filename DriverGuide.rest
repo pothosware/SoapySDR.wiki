@@ -67,7 +67,7 @@ SDR application support
 -------------------------------------------------------------------------
 
 This section describes the necessary calls needed for creating drivers for SDR applications.
-Developers should overload these calls when creating hardware support modules
+Developers should overload these ``SoapySDR::Device`` class calls when creating hardware support modules
 to ensure that most SDR applications will be able to function properly.
 The organization below follows the same listing of API calls found in `Device.hpp`_.
 
