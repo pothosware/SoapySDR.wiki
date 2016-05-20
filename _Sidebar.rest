@@ -73,7 +73,7 @@ Modules
 .. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
-.. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/src/SoapyLMS7
+.. _`Lime Suite support`: https://github.com/myriadrf/LimeSuite/tree/master/SoapyLMS7
 .. _`S9C-ExtIO support`: https://github.com/jocover/SoapyS9C-ExtIO
 
 --------------------------------------------
