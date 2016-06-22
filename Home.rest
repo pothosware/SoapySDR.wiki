@@ -110,9 +110,15 @@ The client API is what users and platform maintainers write their code with to u
 * SoapySDR offers a C API through the `SoapySDRDevice C wrapper`_
 * SoapySDR offers a Python API through the `SoapySDR Python module`_
 
+Example code:
+
+* The `C API example wiki page`_ includes a basic example
+* The `SoapySDR Python module`_ contains a python example
+
 .. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp
 .. _`SoapySDRDevice C wrapper`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.h
 .. _`SoapySDR Python module`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
+.. _`C API example wiki page`: https://github.com/pothosware/SoapySDR/wiki/C_API_Example
 
 --------------------
 Driver API
