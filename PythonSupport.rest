@@ -44,7 +44,7 @@ Basic example
 
     #create device instance
     #args can be user defined or from the enumeration result
-    args = dict(driver="rtl")
+    args = dict(driver="rtlsdr")
     sdr = SoapySDR.Device(args)
 
     #query device info
