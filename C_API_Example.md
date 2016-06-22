@@ -1,6 +1,6 @@
 ## Basic C API example
 
-Compile with: ``gcc -std=c99 soapy.c  -lSoapySDR && ./a.out``
+Compile with: ``gcc -std=c99 example.c  -lSoapySDR && ./a.out``
 
 
 ```
