@@ -49,7 +49,7 @@ int main(void)
 
     SoapySDRRange *ranges = SoapySDRDevice_getFrequencyRange(sdr, SOAPY_SDR_RX, 0, &length);
     printf("Rx freq ranges: ");
-    for (size_t i = 0; i < length; i++) printf("[%g MHz -> %g MHz], ", ranges[i].minimum, ranges[i].maximum);
+    for (size_t i = 0; i < length; i++) printf("[%g Hz -> %g Hz], ", ranges[i].minimum, ranges[i].maximum);
     printf("\n");
     free(ranges);
 
