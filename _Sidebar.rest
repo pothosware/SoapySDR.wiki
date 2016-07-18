@@ -82,10 +82,12 @@ Platforms
 
 * `Pothos SDR`_
 * `Cubic SDR`_
+* `Rx Tools`_
 * `GNURadio blocks`_
 * `Osmocom blocks`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/pothos-sdr/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
+.. _`Rx Tools`: https://github.com/rxseger/rx_tools
 .. _`GNURadio blocks`: https://github.com/pothosware/gr-sdr/wiki
 .. _`Osmocom blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
