@@ -11,7 +11,6 @@ Resources
 * `FAQ`_
 * `Build guide`_
 * `Driver guide`_
-* `Users' group`_
 * `SoapySDR header files`_
 * `Doxygen documentation`_
 * `Python binding support`_
@@ -20,11 +19,30 @@ Resources
 .. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
 .. _`Build guide`: https://github.com/pothosware/SoapySDR/wiki/BuildGuide
 .. _`Driver guide`: https://github.com/pothosware/SoapySDR/wiki/DriverGuide
-.. _`Users' group`: https://github.com/pothosware/pothos/wiki/Support
 .. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
 .. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
 .. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 .. _`Pothos SDR Tutorial`: https://github.com/pothosware/pothos-sdr/wiki/Tutorial
+
+-----------------------------------------------------------------
+Community
+-----------------------------------------------------------------
+
+* `Help and support`_
+* `Pothos users' group`_
+* `Twitter @pothosware`_
+* `IRC chat #pothos`_
+* `Contract services`_
+* `Developer blog`_
+* `Contributing`_
+
+.. _`Help and support`: https://github.com/pothosware/pothos/wiki/Support
+.. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
+.. _`Twitter @pothosware`: https://twitter.com/pothosware
+.. _`IRC chat #pothos`: https://kiwiirc.com/client/irc.freenode.net/#pothos
+.. _`Contract services`: http://pothosware.com/#services
+.. _`Developer blog`: http://www.joshknows.com/blog
+.. _`Contributing`: https://github.com/pothosware/SoapySDR/wiki/Contributing
 
 -----------------------------------------------------------------
 Downloads
