@@ -53,13 +53,11 @@ usually indicated by the "SPDX-License-Identifier".
 ------------------------------------------------------------------------
 Adding new dependencies
 ------------------------------------------------------------------------
-The overall goal is to minimize the number of external dependencies required by the core framework.
-We would like to keep Pothos as easy to install as possible, even if some components may be a pain to install.
-Therefore, a new dependency is usually a cause for a new component repository.
-This avoids burdening an existing repository with new dependencies.
+The required dependencies vary widely depending upon which hardware devices are going to be used.
+However, SoapySDR itself requires very little in the way of dependencies.
+Ideally, just CMake and a compiler, and perhaps optional language bindings.
+The overall goal is to minimize the number of external dependencies required by core library
+to keep SoapySDR as easy to install as possible.
 
-Be creative with the plugin registry:
-If you think a dependency is required to implement a feature in the core library,
-you can probably add to the API, however the implementation will call into an optional plugin.
-The optional plugin contains all of the interfacing with the new dependency.
-Users that dont have the dependency, dont get the feature.
+Any new dependencies should either be optional by way of the build system,
+or a requirement for a hardware support module and not the SoapySDR library.
