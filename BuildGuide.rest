@@ -99,6 +99,10 @@ Unix instructions
     sudo ldconfig #needed on debian systems
     SoapySDRUtil --info
 
+If you want to change installation paths to something more specific, the cmake line could look like this:
+::
+    cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DLIB_INSTALL_DIR:PATH=lib64 -DLIB_SUFFIX=64 -DSOAPY_SDR_ROOT=/usr ..
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows instructions
 ^^^^^^^^^^^^^^^^^^^^^^^^^
