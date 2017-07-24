@@ -3,7 +3,7 @@
 Compile with: ``gcc -std=c99 example.c  -lSoapySDR && ./a.out``
 
 
-```
+```c
 #include <SoapySDR/Device.h>
 #include <SoapySDR/Formats.h>
 #include <stdio.h> //printf
