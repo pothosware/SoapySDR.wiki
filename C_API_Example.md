@@ -34,6 +34,12 @@ int main(void)
     SoapySDRDevice *sdr = SoapySDRDevice_make(&args);
     SoapySDRKwargs_clear(&args);
 
+    if (sdr == NULL)
+    {
+        printf("SoapySDRDevice_make fail: %s\n", SoapySDRDevice_lastError());
+        return EXIT_FAILURE;
+    }
+
     //query device info
     char** names = SoapySDRDevice_listAntennas(sdr, SOAPY_SDR_RX, 0, &length);
     printf("Rx antennas: ");
