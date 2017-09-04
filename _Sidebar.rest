@@ -104,6 +104,7 @@ Platforms
 * `LuaRadio`_
 * `GNURadio blocks`_
 * `Osmocom blocks`_
+* `QSpectrumAnalyzer`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/pothos-sdr/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -111,3 +112,4 @@ Platforms
 .. _`LuaRadio`: http://luaradio.io/
 .. _`GNURadio blocks`: https://github.com/pothosware/gr-sdr/wiki
 .. _`Osmocom blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
+.. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
