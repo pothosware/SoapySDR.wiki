@@ -139,6 +139,8 @@ Gain API
 Implement ``listGains()``, ``setGain(dir, chan, name, value)``, and ``getGainRange(dir, chan, name)``
 for every amplification and attenuation element used in the specified channel. Units are in dB.
 
+Typically, attenuators are represented by a negative range such as [-18 to 0 dB], and LNAs and PAs are represented by a positive range such as [0 to 31 dB].
+
 The ``setGain(dir, chan, value)`` variant attempts to set an overall gain across all elements in the channel.
 Overload this variant as well to implement a preferable distribution method.
 
