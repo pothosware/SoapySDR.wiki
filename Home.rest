@@ -27,7 +27,9 @@ Philosophy
 There are a family of devices known as SDRs with RF frontends, ADCs, DACs, and a PC interface.
 The project goal is to support this general type of device known as SDR.
 SoapySDR is not intended to be a generalized hardware abstraction library.
-Doing so would be overwhelming and prevent the project from ever being released.
+However, with interfaces for registers, generalized settings, spi, i2c, etc;
+its feasible to wrap arbitrary hardware or SoC devices in a SoapySDR plugin
+as a convenient way to get network support and python language bindings.
 
 --------------------
 Vendor neutral
