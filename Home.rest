@@ -114,7 +114,7 @@ Client API
 
 The client API is what users and platform maintainers write their code with to use a SDR device.
 
-* SoapySDR offers a C++ API through the `SoapySDR::Device class`_
+* SoapySDR offers a C++ API through the `SoapySDR::Device class`_ (`doxygen`_)
 * SoapySDR offers a C API through the `SoapySDRDevice C wrapper`_
 * SoapySDR offers a Python API through the `SoapySDR Python module`_
 
@@ -124,6 +124,7 @@ Example code:
 * The `SoapySDR Python module`_ contains a python example
 
 .. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp
+.. _`doxygen`: https://pothosware.github.io/SoapySDR/doxygen/latest/classSoapySDR_1_1Device.html
 .. _`SoapySDRDevice C wrapper`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.h
 .. _`SoapySDR Python module`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 .. _`C API example wiki page`: https://github.com/pothosware/SoapySDR/wiki/C_API_Example
