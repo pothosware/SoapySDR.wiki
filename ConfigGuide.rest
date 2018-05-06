@@ -75,6 +75,8 @@ Here is a list of some of the supported packages: https://github.com/pothosware/
 When to build from source
 --------------------
 
+.. image:: http://i.imgur.com/n7WReFx.png
+
 Source installs are not as streamlined as as a package management system and can get messy for beginners.
 There are development tools, development packages, compatible versions, configuration options, environment variables to deal with;
 and keeping track of whats installed from existing packages and whats in your installation directory (typically /usr/local).
@@ -110,6 +112,8 @@ So if the software you are building depends on SoapySDR for C/C++ compiling, ple
 --------------------
 Avoid simultaneous installs
 --------------------
+
+.. image:: https://i.imgur.com/3OhdChM.jpg
 
 The biggest support headache is that source installs
 make it very easy to install multiple overlapping
