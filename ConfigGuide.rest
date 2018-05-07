@@ -46,6 +46,11 @@ topology of various SDR software drivers and applications, with SoapySDR in the 
 What to install
 ^^^^^^^^^^^^^^^^^^^^^^^
 
+**Note** This is general advice geared to newbies coming across this software.
+Theres plenty of ways that this section could be more nuanced
+at the expense of becoming more confusing.
+So if you happen to know what you're doing, more power to you!
+
 --------------------
 Package installs
 --------------------
@@ -96,8 +101,8 @@ Before we continue, ask yourself:
 For example, someone wants to install the latest LimeSuite.
 In this case, they will probably want to clone and build LimeSuite from source.
 However, they may be tempted to also build SoapySDR from source.
-Which is technically an OK thing to do, however if they happen to be a newbie, the extra complexity
-and ensuing confusion is probably not worth it.
+Which is technically an OK thing to do, however if you happen to be a newbie,
+then the extra complexity is probably not worth it.
 
 **Attention debian/ubuntu/PPA users**
 
