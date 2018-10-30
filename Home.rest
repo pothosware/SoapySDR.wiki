@@ -142,9 +142,11 @@ To support hardware in SoapySDR, simply do the following:
 * Implement overloads for a custom `SoapySDR::Device class`_
 * Implement the discovery function to locate devices on the system
 * Implement the factory function to instantiate the device object
+* Further reading: `Stream status indicators`_
 
 .. _`Driver Guide`: https://github.com/pothosware/SoapySDR/wiki/DriverGuide
 .. _`ExampleDriver`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
+.. _`Stream status indicators`: https://github.com/pothosware/SoapySDR/wiki/StreamStatusIndicators
 
 --------------------
 Feedback
