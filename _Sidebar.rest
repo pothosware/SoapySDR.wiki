@@ -120,6 +120,6 @@ Platforms
 .. _`Cubic SDR`: http://cubicsdr.com/
 .. _`Rx Tools`: https://github.com/rxseger/rx_tools
 .. _`LuaRadio`: http://luaradio.io/
-.. _`GNURadio blocks`: https://github.com/pothosware/gr-sdr/wiki
+.. _`GNURadio blocks`: https://gitlab.com/librespacefoundation/gr-soapy
 .. _`Osmocom blocks`: http://sdr.osmocom.org/trac/wiki/GrOsmoSDR
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
