@@ -83,6 +83,7 @@ Modules
 * `PlutoSDR support`_
 * `Iris support`_
 * `Funcube Dongle Pro+`_
+* `IC-R8600 Receiver`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -103,6 +104,7 @@ Modules
 .. _`PlutoSDR support`: https://github.com/pothosware/SoapyPlutoSDR/wiki
 .. _`Iris support`: https://github.com/skylarkwireless/sklk-soapyiris/wiki
 .. _`Funcube Dongle Pro+`: https://github.com/pothosware/SoapyFCDPP/wiki
+.. _`IC-R8600 Receiver`: https://github.com/dmitryelj/SoapyICR8600
 
 --------------------------------------------
 Platforms
