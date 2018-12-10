@@ -103,6 +103,16 @@ If you want to change installation paths to something more specific, the cmake l
 ::
     cmake -DCMAKE_INSTALL_PREFIX:PATH=/usr -DLIB_INSTALL_DIR:PATH=lib64 -DLIB_SUFFIX=64 -DSOAPY_SDR_ROOT=/usr ..
 
+**Rebuild after pulling from git**
+::
+
+    cd build #use previous build directory, no need to run cmake again
+
+    make -j4
+    sudo make install
+
+    #repeat this step for projects that depend on SoapySDR
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^
 Windows instructions
 ^^^^^^^^^^^^^^^^^^^^^^^^^
