@@ -134,7 +134,7 @@ Typically binaries in /usr/bin and /usr/local/bin will both be part of the searc
 and similarly /usr/lib and /usr/local/lib for the library search path
 (Note that your particular OS and .bashrc may vary).
 
-**Be very conscience of what is installed by the package manager!**
+**Be very conscious of what is installed by the package manager!**
 
 Lets say you are building SoapySDR from source.
 Well, it could already be installed by your package manager!
