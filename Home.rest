@@ -172,20 +172,6 @@ Your platform here
 Use SoapySDR to bring SDR support into your platform or application.
 
 --------------------
-GNU Radio
---------------------
-
-* The `gr-soapy`_ source/sink blocks are a vendor neutral set of blocks for GNU Radio.
-  This will make it easy for GNU Radio developers to maintain the component,
-  and vendors can continue updating modules and supporting new hardware.
-
-* `GrOsmoSDR`_ also provides a set of soapy source/sink blocks, along with many other hardware support wrappers for GNU Radio. GrOsmoSDR is how `GQRX`_ gets its hardware support. To use SoapySDR devices in GrOsmoSDR, simply build with soapy support and add the key/value pair "soapy=0" to the list of device arguments.
-
-.. _`gr-soapy`: https://gitlab.com/librespacefoundation/gr-soapy
-.. _`GrOsmoSDR`: https://osmocom.org/projects/gr-osmosdr/wiki/GrOsmoSDR
-.. _`GQRX`: http://gqrx.dk/
-
---------------------
 Pothos SDR
 --------------------
 
@@ -195,3 +181,28 @@ The Pothos data flow project uses SoapySDR for its SDR source and sink blocks.
 * Pothos SDR project page: https://github.com/pothosware/PothosSoapy/wiki
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSoapy/images/sdr_blocks.png
+
+--------------------
+GNU Radio
+--------------------
+
+* The `gr-soapy`_ source/sink blocks are a vendor neutral set of blocks for GNU Radio.
+  This will make it easy for GNU Radio developers to maintain the component,
+  and vendors can continue updating modules and supporting new hardware.
+
+* `GrOsmoSDR`_ also provides a set of soapy source/sink blocks, along with many other hardware support wrappers for GNU Radio. GrOsmoSDR is how `GQRX`_ gets its hardware support. To use SoapySDR devices in GrOsmoSDR, simply build with soapy support and add the key/value pair "soapy=0" to the list of device arguments.
+
+* In addition, `SoapyUHD`_ can provided UHD binding for SoapySDR, such that SoapySDR supported devices can be used within the gr-uhd source/sink blocks. Provided that the SoapyUHD support module is installed in UHD's module search path.
+
+.. _`gr-soapy`: https://gitlab.com/librespacefoundation/gr-soapy
+.. _`GrOsmoSDR`: https://osmocom.org/projects/gr-osmosdr/wiki/GrOsmoSDR
+.. _`GQRX`: http://gqrx.dk/
+.. _`SoapyUHD`: https://github.com/pothosware/SoapyUHD/wiki
+
+--------------------
+Rx Tools
+--------------------
+
+`Rx Tools`_ are a set of command line tools for Soapy SDR. The tools have some basic signal processing and and ability to pipe samples from stdout so that commands can be chained for RF processing using UNIX command piping.
+
+.. _`Rx Tools`: https://github.com/rxseger/rx_tools
