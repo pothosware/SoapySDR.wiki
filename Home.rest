@@ -172,14 +172,18 @@ Your platform here
 Use SoapySDR to bring SDR support into your platform or application.
 
 --------------------
-GNU Radio SDR
+GNU Radio
 --------------------
 
-* Source and sink blocks: https://github.com/pothosware/gr-sdr/wiki
+* The `gr-soapy`_ source/sink blocks are a vendor neutral set of blocks for GNU Radio.
+  This will make it easy for GNU Radio developers to maintain the component,
+  and vendors can continue updating modules and supporting new hardware.
 
-We have created a vendor neutral gr-sdr component to mainline into GNU Radio.
-This will make it easy for GNU Radio developers to maintain the component,
-and vendors can continue updating modules and supporting new hardware.
+* `GrOsmoSDR`_ also provides a set of soapy source/sink blocks, along with many other hardware support wrappers for GNU Radio. GrOsmoSDR is how `GQRX`_ gets its hardware support. To use SoapySDR devices in GrOsmoSDR, simply build with soapy support and add the key/value pair "soapy=0" to the list of device arguments.
+
+.. _`gr-soapy`: https://gitlab.com/librespacefoundation/gr-soapy
+.. _`GrOsmoSDR`: https://osmocom.org/projects/gr-osmosdr/wiki/GrOsmoSDR
+.. _`GQRX`: http://gqrx.dk/
 
 --------------------
 Pothos SDR
