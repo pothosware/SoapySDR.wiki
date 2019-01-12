@@ -95,7 +95,7 @@ Graphical
 --------------------
 
 * `QSpectrumAnalyzer`_ is a python based spectrum analyzer based on SoapySDR python bindings.
-* `Welle.io DAB/DAB+` is an open source DAB and DAB+ software defined radio (SDR). It supports high DPI and touch displays and it runs even on cheap computers like Raspberry Pi 2/3 and 100€ China Windows 10 tablets.
+* `Welle.io DAB/DAB+`_ is an open source DAB and DAB+ software defined radio (SDR). It supports high DPI and touch displays and it runs even on cheap computers like Raspberry Pi 2/3 and 100€ China Windows 10 tablets.
 * `Cubic SDR`_ is a cross-platform Software-Defined Radio application which allows you to navigate the radio spectrum and demodulate any signals you might discover.
 * `GQRX`_ is a C++ based spectrum analyzer which uses SoapySDR through bindings in `GrOsmoSDR`_.
 
@@ -110,7 +110,7 @@ Pothos SDR
 The Pothos data flow project uses SoapySDR for its SDR source and sink blocks.
 
 * Main Pothos project page: https://github.com/pothosware/PothosCore/wiki
-* Pothos SDR project page: https://github.com/pothosware/PothosSoapy/wiki
+* Pothos SoapySDR bindings: https://github.com/pothosware/PothosSoapy/wiki
 
 .. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosSoapy/images/sdr_blocks.png
 
