@@ -98,10 +98,12 @@ Graphical
 * `Welle.io DAB/DAB+`_ is an open source DAB and DAB+ software defined radio (SDR). It supports high DPI and touch displays and it runs even on cheap computers like Raspberry Pi 2/3 and 100€ China Windows 10 tablets.
 * `Cubic SDR`_ is a cross-platform Software-Defined Radio application which allows you to navigate the radio spectrum and demodulate any signals you might discover.
 * `GQRX`_ is a C++ based spectrum analyzer which uses SoapySDR through bindings in `GrOsmoSDR`_.
+* `SDRangel`_ is an Open Source Qt5/OpenGL 3.0+ SDR and signal analyzer frontend to various hardware.
 
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
 .. _`Cubic SDR`: http://cubicsdr.com/
+.. _`SDRangel`: https://github.com/f4exb/sdrangel
 
 --------------------
 Pothos SDR

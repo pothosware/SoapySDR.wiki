@@ -121,6 +121,7 @@ Platforms
 * `QSpectrumAnalyzer`_
 * `RTL433 project`_
 * `Welle.io DAB/DAB+`_
+* `SDRangel analyzer`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -131,3 +132,4 @@ Platforms
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
 .. _`RTL433 project`: https://github.com/merbanan/rtl_433
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
+.. _`SDRangel analyzer`: https://github.com/f4exb/sdrangel
