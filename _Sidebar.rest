@@ -122,6 +122,7 @@ Platforms
 * `RTL433 project`_
 * `Welle.io DAB/DAB+`_
 * `SDRangel analyzer`_
+* `RTLSDR-Airband`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -133,3 +134,4 @@ Platforms
 .. _`RTL433 project`: https://github.com/merbanan/rtl_433
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
 .. _`SDRangel analyzer`: https://github.com/f4exb/sdrangel
+.. _`RTLSDR-Airband`: https://github.com/szpajder/RTLSDR-Airband#rtlsdr-airband
