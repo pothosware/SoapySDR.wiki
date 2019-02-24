@@ -99,11 +99,15 @@ Graphical
 * `Cubic SDR`_ is a cross-platform Software-Defined Radio application which allows you to navigate the radio spectrum and demodulate any signals you might discover.
 * `GQRX`_ is a C++ based spectrum analyzer which uses SoapySDR through bindings in `GrOsmoSDR`_.
 * `SDRangel`_ is an Open Source Qt5/OpenGL 3.0+ SDR and signal analyzer frontend to various hardware.
+* `HABDEC`_ is a RTTY decoder for High Altitude Balloons.
+* `LinHPSDR`_ is an HPSDR application for Linux based on GTK+ 3.
 
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
 .. _`Cubic SDR`: http://cubicsdr.com/
 .. _`SDRangel`: https://github.com/f4exb/sdrangel
+.. _`HABDEC`: https://github.com/ogre/habdec
+.. _`LinHPSDR`: https://github.com/g0orx/linhpsdr
 
 --------------------
 Pothos SDR

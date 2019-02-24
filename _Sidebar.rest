@@ -123,6 +123,8 @@ Platforms
 * `Welle.io DAB/DAB+`_
 * `SDRangel analyzer`_
 * `RTLSDR-Airband`_
+* `HABDEC RTTY decoder`_
+* `LinHPSDR receiver`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -135,3 +137,5 @@ Platforms
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
 .. _`SDRangel analyzer`: https://github.com/f4exb/sdrangel
 .. _`RTLSDR-Airband`: https://github.com/szpajder/RTLSDR-Airband#rtlsdr-airband
+.. _`HABDEC RTTY decoder`: https://github.com/ogre/habdec
+.. _`LinHPSDR receiver`: https://github.com/g0orx/linhpsdr
