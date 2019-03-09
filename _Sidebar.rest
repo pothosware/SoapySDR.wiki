@@ -125,6 +125,7 @@ Platforms
 * `RTLSDR-Airband`_
 * `HABDEC RTTY decoder`_
 * `LinHPSDR receiver`_
+* `HackTV transmitter`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -139,3 +140,4 @@ Platforms
 .. _`RTLSDR-Airband`: https://github.com/szpajder/RTLSDR-Airband#rtlsdr-airband
 .. _`HABDEC RTTY decoder`: https://github.com/ogre/habdec
 .. _`LinHPSDR receiver`: https://github.com/g0orx/linhpsdr
+.. _`HackTV transmitter`: https://github.com/fsphil/hacktv
