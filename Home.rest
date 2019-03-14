@@ -145,11 +145,13 @@ Command line
 * The `RTL433 project`_ is a program to decode traffic from Devices that are broadcasting on 433.9 MHz like temperature sensors.
 * The `Rx Tools`_ project is a set of command line tools for Soapy SDR. The tools have some basic signal processing and and ability to pipe samples from stdout so that commands can be chained for RF processing using UNIX command piping.
 * `HackTV`_ is an analogue TV transmitter with bindings for Soapy SDR.
+* `ODR-DabMod`_ is a DAB (Digital Audio Broadcasting) modulator compliant to ETSI EN 300 401.
 
 .. _`RTLSDR-Airband`: https://github.com/szpajder/RTLSDR-Airband#rtlsdr-airband
 .. _`RTL433 project`: https://github.com/merbanan/rtl_433
 .. _`Rx Tools`: https://github.com/rxseger/rx_tools
 .. _`HackTV`: https://github.com/fsphil/hacktv
+.. _`ODR-DabMod`: https://github.com/Opendigitalradio/ODR-DabMod
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Using SoapySDR
