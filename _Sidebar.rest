@@ -15,6 +15,7 @@ Resources
 * `Doxygen documentation`_
 * `Python binding support`_
 * `GO binding support`_
+* `Rust binding support`_
 * `Pothos SDR Tutorial`_
 
 .. _`FAQ`: https://github.com/pothosware/SoapySDR/wiki/FAQ
@@ -24,6 +25,7 @@ Resources
 .. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
 .. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 .. _`GO binding support`: https://github.com/pothosware/go-soapy-sdr/wiki
+.. _`Rust binding support`: https://github.com/kevinmehall/rust-soapysdr
 .. _`Pothos SDR Tutorial`: https://github.com/pothosware/PothosSoapy/wiki/Tutorial
 
 -----------------------------------------------------------------
