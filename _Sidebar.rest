@@ -135,6 +135,7 @@ Platforms
 * `LinHPSDR receiver`_
 * `HackTV transmitter`_
 * `ODR-DabMod`_
+* `QUISK SDR`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -151,3 +152,4 @@ Platforms
 .. _`LinHPSDR receiver`: https://github.com/g0orx/linhpsdr
 .. _`HackTV transmitter`: https://github.com/fsphil/hacktv
 .. _`ODR-DabMod`: https://github.com/Opendigitalradio/ODR-DabMod
+.. _`QUISK SDR`: http://james.ahlstrom.name/quisk/

@@ -99,6 +99,7 @@ Graphical
 * `SDRangel`_ is an Open Source Qt5/OpenGL 3.0+ SDR and signal analyzer frontend to various hardware.
 * `HABDEC`_ is a RTTY decoder for High Altitude Balloons.
 * `LinHPSDR`_ is an HPSDR application for Linux based on GTK+ 3.
+* `QUISK`_ is a graphical receiver and transmitter application.
 
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
@@ -106,6 +107,7 @@ Graphical
 .. _`SDRangel`: https://github.com/f4exb/sdrangel
 .. _`HABDEC`: https://github.com/ogre/habdec
 .. _`LinHPSDR`: https://github.com/g0orx/linhpsdr
+.. _`QUISK`: http://james.ahlstrom.name/quisk/
 
 --------------------
 Pothos SDR
