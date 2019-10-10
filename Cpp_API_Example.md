@@ -1,6 +1,6 @@
 # Basic C++ API example
 
-Compile with `g++ Example.cpp -O Example -lSoapySDR`
+Compile with `g++ Example.cpp -o Example -lSoapySDR`
 
 # Example Code:
 
