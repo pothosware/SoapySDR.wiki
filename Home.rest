@@ -193,6 +193,7 @@ The client API is what users and platform maintainers write their code with to u
 Example code:
 
 * The `C API example wiki page`_ includes a basic example
+* The `C++ API example wiki page`_ includes a basic C++ example
 * The `SoapySDR Python module`_ contains a python example
 
 .. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp
@@ -200,6 +201,7 @@ Example code:
 .. _`SoapySDRDevice C wrapper`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.h
 .. _`SoapySDR Python module`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 .. _`C API example wiki page`: https://github.com/pothosware/SoapySDR/wiki/C_API_Example
+.. _`C++ API example wiki page`: https://github.com/pothosware/SoapySDR/wiki/Cpp_API_Example
 .. _`SoapySDR GO project`: https://github.com/pothosware/go-soapy-sdr/wiki
 .. _`SoapySDR Rust project`: https://github.com/kevinmehall/rust-soapysdr
 
