@@ -136,6 +136,8 @@ Platforms
 * `HackTV transmitter`_
 * `ODR-DabMod`_
 * `QUISK SDR`_
+* `SigDigger`_
+* `Suscan`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -153,3 +155,5 @@ Platforms
 .. _`HackTV transmitter`: https://github.com/fsphil/hacktv
 .. _`ODR-DabMod`: https://github.com/Opendigitalradio/ODR-DabMod
 .. _`QUISK SDR`: http://james.ahlstrom.name/quisk/
+.. _`SigDigger`: https://github.com/BatchDrake/SigDigger
+.. _`Suscan`: https://github.com/BatchDrake/Suscan

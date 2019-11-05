@@ -100,6 +100,7 @@ Graphical
 * `HABDEC`_ is a RTTY decoder for High Altitude Balloons.
 * `LinHPSDR`_ is an HPSDR application for Linux based on GTK+ 3.
 * `QUISK`_ is a graphical receiver and transmitter application.
+* `SigDigger`_ is a free digital signal analyzer based on Suscan
 
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
@@ -108,6 +109,7 @@ Graphical
 .. _`HABDEC`: https://github.com/ogre/habdec
 .. _`LinHPSDR`: https://github.com/g0orx/linhpsdr
 .. _`QUISK`: http://james.ahlstrom.name/quisk/
+.. _`SigDigger`: https://github.com/BatchDrake/SigDigger
 
 --------------------
 Pothos SDR
@@ -146,12 +148,14 @@ Command line
 * The `Rx Tools`_ project is a set of command line tools for Soapy SDR. The tools have some basic signal processing and and ability to pipe samples from stdout so that commands can be chained for RF processing using UNIX command piping.
 * `HackTV`_ is an analogue TV transmitter with bindings for Soapy SDR.
 * `ODR-DabMod`_ is a DAB (Digital Audio Broadcasting) modulator compliant to ETSI EN 300 401.
+* `Suscan`_ is a realtime DSP processing library. It provides a set of useful abstractions to perform dynamic digital signal analysis and demodulation.
 
 .. _`RTLSDR-Airband`: https://github.com/szpajder/RTLSDR-Airband#rtlsdr-airband
 .. _`RTL433 project`: https://github.com/merbanan/rtl_433
 .. _`Rx Tools`: https://github.com/rxseger/rx_tools
 .. _`HackTV`: https://github.com/fsphil/hacktv
 .. _`ODR-DabMod`: https://github.com/Opendigitalradio/ODR-DabMod
+.. _`Suscan`: https://github.com/BatchDrake/Suscan
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Using SoapySDR
