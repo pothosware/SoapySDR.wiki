@@ -101,6 +101,7 @@ Graphical
 * `LinHPSDR`_ is an HPSDR application for Linux based on GTK+ 3.
 * `QUISK`_ is a graphical receiver and transmitter application.
 * `SigDigger`_ is a free digital signal analyzer based on Suscan
+* `SdrGlut`_ is a simple software defined radio player. Using glut for drawing and glui for its dialogs makes it tiny compared to programs that use QT5 or wxWidgets.
 
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
@@ -110,6 +111,7 @@ Graphical
 .. _`LinHPSDR`: https://github.com/g0orx/linhpsdr
 .. _`QUISK`: http://james.ahlstrom.name/quisk/
 .. _`SigDigger`: https://github.com/BatchDrake/SigDigger
+.. _`SdrGlut`: https://github.com/righthalfplane/SdrGlut
 
 --------------------
 Pothos SDR
