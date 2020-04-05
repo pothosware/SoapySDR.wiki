@@ -54,7 +54,7 @@ OSX
 
 **Step 2)** Install SoapySDR, various support modules, and dependencies
 with a few simple commands using the `Pothos Homebrew tap`_
-or follow the instructions below to build from source.
+or ensure you have `make` and `cmake` installed, and then follow the unix instructions below to build from source.
 
 .. _`Pothos Homebrew tap`: https://github.com/pothosware/homebrew-pothos/wiki
 
