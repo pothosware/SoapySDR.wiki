@@ -145,32 +145,3 @@ such has gr-osmosdr or limesuite.
 * Second recommendation: remove this package and everything it depends on from the package manager.
   Any of the removed packages will also have to be built from source.
   In the chain of dependencies, once a node is built from source, so should all of its dependent nodes.
-
-^^^^^^^^^^^^^^^^^^^^^^^
-Common errors
-^^^^^^^^^^^^^^^^^^^^^^^
-
-No modules found!
-
-Cmake config error
-
-Multiple modules error
-
-TODO
-
-
-^^^^^^^^^^^^^^^^^^^^^^^
-When to install SoapyRemote
-^^^^^^^^^^^^^^^^^^^^^^^
-
-^^^^^^^^^^^^^^^^^^^^^^^
-Python bindings and PYTHONPATH
-^^^^^^^^^^^^^^^^^^^^^^^
-
-^^^^^^^^^^^^^^^^^^^^^^^
-UHD bindings
-^^^^^^^^^^^^^^^^^^^^^^^
-
-^^^^^^^^^^^^^^^^^^^^^^^
-GnuRadio bindings
-^^^^^^^^^^^^^^^^^^^^^^^
