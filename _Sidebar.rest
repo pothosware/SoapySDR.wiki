@@ -106,7 +106,7 @@ Modules
 .. _`UHD support`: https://github.com/pothosware/SoapyUHD/wiki
 .. _`Blade RF support`: https://github.com/pothosware/SoapyBladeRF/wiki
 .. _`Hack RF support`: https://github.com/pothosware/SoapyHackRF/wiki
-.. _`Radioberry support`: https://github.com/pothosware/SoapyHackRF/wiki
+.. _`Radioberry support`: https://github.com/pothosware/SoapySDR/wiki/Soapy-SDR-plugin-for-Radioberry
 .. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
