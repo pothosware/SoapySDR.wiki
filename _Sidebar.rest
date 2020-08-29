@@ -83,6 +83,7 @@ Modules
 * `Hack RF support`_
 * `RTL-SDR support`_
 * `SDR Play support`_
+* `Radioberry support`_
 * `Red Pitaya support`_
 * `Lime Suite support`_
 * `Airspy support`_
@@ -105,6 +106,7 @@ Modules
 .. _`UHD support`: https://github.com/pothosware/SoapyUHD/wiki
 .. _`Blade RF support`: https://github.com/pothosware/SoapyBladeRF/wiki
 .. _`Hack RF support`: https://github.com/pothosware/SoapyHackRF/wiki
+.. _`Radioberry support`: https://github.com/pothosware/SoapyHackRF/wiki
 .. _`RTL-SDR support`: https://github.com/pothosware/SoapyRTLSDR/wiki
 .. _`SDR Play support`: https://github.com/pothosware/SoapySDRPlay/wiki
 .. _`Red Pitaya support`: https://github.com/pothosware/SoapyRedPitaya/wiki
