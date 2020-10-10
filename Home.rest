@@ -102,6 +102,8 @@ Graphical
 * `QUISK`_ is a graphical receiver and transmitter application.
 * `SigDigger`_ is a free digital signal analyzer based on Suscan
 * `SdrGlut`_ is a simple software defined radio player. Using glut for drawing and glui for its dialogs makes it tiny compared to programs that use QT5 or wxWidgets.
+* `QRadioLink`_ is a VOIP GNU/Linux SDR transceiver application using Internet protocols for communication.
+* `OpenWebRX`_ is a multi-user SDR receiver that can be operated from any web browser.
 
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
@@ -112,6 +114,8 @@ Graphical
 .. _`QUISK`: http://james.ahlstrom.name/quisk/
 .. _`SigDigger`: https://github.com/BatchDrake/SigDigger
 .. _`SdrGlut`: https://github.com/righthalfplane/SdrGlut
+.. _`QRadioLink`: https://github.com/qradiolink/qradiolink
+.. _`OpenWebRX`: https://github.com/jketterl/openwebrx/wiki
 
 --------------------
 Pothos SDR

@@ -143,6 +143,8 @@ Platforms
 * `SigDigger`_
 * `Suscan`_
 * `SdrGlut`_
+* `QRadioLink`_
+* `OpenWebRX`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -163,3 +165,5 @@ Platforms
 .. _`SigDigger`: https://github.com/BatchDrake/SigDigger
 .. _`Suscan`: https://github.com/BatchDrake/Suscan
 .. _`SdrGlut`: https://github.com/righthalfplane/SdrGlut
+.. _`QRadioLink`: https://github.com/qradiolink/qradiolink
+.. _`OpenWebRX`: https://github.com/jketterl/openwebrx/wiki
