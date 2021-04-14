@@ -56,7 +56,7 @@ This allows vendors to maintain a SoapySDR module along with their driver build 
 
 Via the environment variable `SOAPY_SDR_PLUGIN_PATH` it is possible to specify custom alternative
 search paths for installed modules.
-(e.g. `export SOAPY_SDR_PLUGIN_PATH=~/workspace/SoapyRemote/build/install_here/lib/SoapySDR/modules0.8`)
+(e.g. `export SOAPY_SDR_PLUGIN_PATH=/opt/SoapyRemote/lib/SoapySDR/modules0.8`)
 
 --------------------
 Licence friendly
