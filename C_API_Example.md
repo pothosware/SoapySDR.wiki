@@ -70,12 +70,7 @@ int main(void)
     }
 
     //setup a stream (complex floats)
-    // SoapySDRStream *rxStream = SoapySDRDevice_setupStream(sdr, SOAPY_SDR_RX, SOAPY_SDR_CF32, NULL, 0, NULL);
-    // not compiled at least since 0.7.1
-    // use below instead { // just for build 
-    SoapySDRStream *rxStream;
-    SoapySDRDevice_setupStream(sdr, &rxStream, SOAPY_SDR_RX, SOAPY_SDR_CF32, NULL, 0, NULL);
-    // }
+    SoapySDRStream *rxStream = SoapySDRDevice_setupStream(sdr, SOAPY_SDR_RX, SOAPY_SDR_CF32, NULL, 0, NULL);
     if (rxStream == NULL)
     {
         printf("setupStream fail: %s\n", SoapySDRDevice_lastError());
