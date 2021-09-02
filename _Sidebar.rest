@@ -36,6 +36,7 @@ Community
 * `Pothos users' group`_
 * `Twitter @pothosware`_
 * `IRC chat #pothos`_
+* `Slack workspace`_
 * `Contract services`_
 * `Developer blog`_
 * `Contributing`_
@@ -44,7 +45,8 @@ Community
 .. _`Help and support`: https://github.com/pothosware/PothosCore/wiki/Support
 .. _`Pothos users' group`: https://groups.google.com/d/forum/pothos-users
 .. _`Twitter @pothosware`: https://twitter.com/pothosware
-.. _`IRC chat #pothos`: https://kiwiirc.com/client/irc.freenode.net/#pothos
+.. _`IRC chat #pothos`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-irc-channel
+.. _`Slack workspace`: https://github.com/pothosware/PothosCore/wiki/Support#pothos-slack-workspace
 .. _`Contract services`: http://pothosware.com/#services
 .. _`Developer blog`: http://www.joshknows.com/blog
 .. _`Contributing`: https://github.com/pothosware/SoapySDR/wiki/Contributing
