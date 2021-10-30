@@ -1,0 +1,117 @@
+============================================
+.NET bindings for SoapySDR
+============================================
+
+**If you've stumbled upon this page, this is referring to in-progress development, and the information within can change at any point before release.**
+
+See `this`_ branch.
+
+The .NET bindings for SoapySDR give the user access to the full SoapySDR functionality
+in C#. There are some differences between the C++ API and the .NET API, primarily to
+better match C# coding conventions and take advantage of native .NET capabilities to
+provide convenient extensions to the API. These changes will be explained below, and
+full .NET API documentation is available **(TODO: link when uploaded)** here.
+
+There is currently no Mono support, as CMake only natively supports C# on Windows with MSVC.
+
+.. _`this`: https://github.com/pothosware/SoapySDR/tree/wip/csharp branch.
+
+--------------------------
+Dependencies
+--------------------------
+
+The following dependencies are needed to build SoapySDR's .NET bindings. Links to prebuilt installers within.
+
+- `CMake`_ (3.8)+: necessary for native C# support
+- `SWIG`_: used to bridge C++ and C#
+
+.. _`CMake`: https://cmake.org/download/
+.. _`SWIG`: http://www.swig.org/download.html
+
+--------------------------
+Changes for .NET API
+--------------------------
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Device class properties
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+::
+
+    TODO
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+New stream classes
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+::
+
+    TODO
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Native enum types
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+::
+
+    TODO
+
+--------------------------
+Basic example
+--------------------------
+
+.. code-block:: csharp
+
+    // Enumerate devices.
+    var results = SoapySDR.Device.Enumerate();
+    foreach(var result in results)
+        System.Console.WriteLine(result);
+
+    // Create device instance.
+    // Args can be user-defined or from the enumeration result.
+    var args = "driver=rtlsdr";
+    var sdr = new SoapySDR.Device(args);
+
+    // Query device info.
+    System.Console.WriteLine("Antennas:");
+    foreach(var antenna in sdr.ListAntennas(SoapySDR.Direction.Rx, 0)))
+        System.Console.WriteLine(" * " + antenna);
+
+    System.Console.WriteLine("Gains:");
+    foreach(var gain in sdr.ListGains(SoapySDR.Direction.Rx, 0)))
+        System.Console.WriteLine(" * " + gain);
+
+    System.Console.WriteLine("Frequency ranges:");
+    foreach(var freqRange in sdr.GetFrequencyRange(SoapySDR.Direction.Rx, 0)))
+        System.Console.WriteLine(" * " + freqRange);
+
+    // Apply settings.
+    sdr.SetSampleRate(SoapySDR.Direction.Rx, 0, 1e6);
+    sdr.SetFrequency(SoapySDR.Direction.Rx, 0, 912.3e6);
+
+    // Setup a stream (complex floats).
+    var rxStream = sdr.SetupComplexRxStream<float>(new uint[]{0}, "");
+    rxStream.Activate(); // Start streaming
+
+    // Create a reusable array for RX samples.
+    var buff = new float[rxStream.MTU * 2];
+
+    // Receive some samples.
+    for(var i = 0; i < 10; ++i)
+    {
+        SoapySDR.StreamResult streamResult;
+
+        var errorCode = rxStream.Read<float>(ref buff, out streamResult);
+        System.Console.WriteLine("Error code:     " + errorCode);
+        System.Console.WriteLine("Receive flags:  " + streamResult.Flags);
+        System.Console.WriteLine("Timestamp (ns): " + streamResult.TimeNs);
+    }
+
+    // Shut down the stream.
+    rxStream.Deactivate();
+    rxStream.Close();
+
+--------------------------
+More examples
+--------------------------
+
+**TODO**
+
+* https://github.com/pothosware/SoapySDR/tree/master/csharp/apps
