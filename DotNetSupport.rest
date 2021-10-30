@@ -98,7 +98,7 @@ Basic example
     {
         SoapySDR.StreamResult streamResult;
 
-        var errorCode = rxStream.Read<float>(ref buff, out streamResult);
+        var errorCode = rxStream.Read<float>(ref buff, SoapySDR.StreamFlags.None, 0, 0, out streamResult);
         System.Console.WriteLine("Error code:     " + errorCode);
         System.Console.WriteLine("Receive flags:  " + streamResult.Flags);
         System.Console.WriteLine("Timestamp (ns): " + streamResult.TimeNs);
