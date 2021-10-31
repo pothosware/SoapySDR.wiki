@@ -12,7 +12,7 @@ better match C# coding conventions and take advantage of native .NET capabilitie
 provide convenient extensions to the API. These changes will be explained below, and
 full .NET API documentation is available **(TODO: link when uploaded)** here.
 
-There is currently no Mono support, as CMake only natively supports C# on Windows with MSVC.
+There is currently no planned Mono support, as CMake only natively supports C# on Windows with MSVC.
 
 .. _`this`: https://github.com/pothosware/SoapySDR/tree/wip/csharp branch.
 
@@ -35,6 +35,29 @@ Changes for .NET API
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Device class properties
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Per C# API convention, trivial ``SoapySDR::Device`` getters and setters are exposed via properties.
+
+Read-write properties are generally device-wide and independent of RF direction. For example:
+
+- C++: ``rate = sdr->getMasterClockRate()`` and ``sdr->setMasterClockRate(rate)``
+- .NET: ``rate = sdr.MasterClockRate`` and ``sdr.MasterClockRate = rate``
+
+Device identification getters are now accessed by read-only properties. For example:
+
+- C++: ``key = sdr->getHardwareKey()``
+- .NET: ``key = sdr.HardwareKey``
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Native enum types
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+::
+
+    TODO
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Setting/Sensor convenience functions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ::
 
     TODO
@@ -47,11 +70,17 @@ New stream classes
     TODO
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Native enum types
+Templated conversion functions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ::
 
     TODO
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Other
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+- Functions that accept ``SoapySDR::Kwargs`` as arguments on the C++ layer can accept either a string or any ``IDictionary<string, string>`` subclass.
 
 --------------------------
 Basic example
