@@ -2,18 +2,12 @@
 LuaJIT bindings for SoapySDR
 ============================================
 
-**If you've stumbled upon this page, this is referring to in-progress development, and the information within can change at any point before release.**
-
-See `this`_ branch.
-
 The LuaJIT bindings for SoapySDR give the user access to the full SoapySDR functionality
 in LuaJIT without having to directly call into the C API. The API is largely identical to
 the C++ API, but the functions themselves are more 1-to-1 with the C API, with overloads
 removed and more descriptive function names. Otherwise, there are only small changes, which
 will be explained below. Full API documentation is available **(TODO: link when uploaded)**
 here.
-
-.. _`this`: https://github.com/pothosware/SoapySDR/tree/wip/luajit branch.
 
 --------------------------
 Dependencies
@@ -48,7 +42,7 @@ Basic example
     -- Create device instance.
     -- Args can be user-defined or from the enumeration result.
     local args = {driver = "rtl-sdr"}
-    local sdr = SoapySDR.Device(args)
+    local sdr = SoapySDR.Device.new(args)
 
     -- Query device info.
     print("Antennas:")
@@ -97,8 +91,6 @@ Basic example
 --------------------------
 More examples
 --------------------------
-
-**TODO**
 
 * https://github.com/pothosware/SoapySDR/tree/master/luajit/apps
 
