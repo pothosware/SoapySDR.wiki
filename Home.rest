@@ -108,6 +108,7 @@ Graphical
 * `SdrGlut`_ is a simple software defined radio player. Using glut for drawing and glui for its dialogs makes it tiny compared to programs that use QT5 or wxWidgets.
 * `QRadioLink`_ is a VOIP GNU/Linux SDR transceiver application using Internet protocols for communication.
 * `OpenWebRX`_ is a multi-user SDR receiver that can be operated from any web browser.
+* `SDR++`_ is a cross-platform and open source SDR software with the aim of being bloat free and simple to use.
 
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
@@ -120,6 +121,7 @@ Graphical
 .. _`SdrGlut`: https://github.com/righthalfplane/SdrGlut
 .. _`QRadioLink`: https://github.com/qradiolink/qradiolink
 .. _`OpenWebRX`: https://github.com/jketterl/openwebrx/wiki
+.. _`SDR++`: https://github.com/AlexandreRouma/SDRPlusPlus
 
 --------------------
 Pothos SDR
