@@ -79,7 +79,7 @@ Basic example
 More examples
 --------------------------
 
-* https://github.com/pothosware/SoapySDR/tree/master/python/apps
+* https://github.com/pothosware/SoapySDR/tree/master/swig/python/apps
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Factory API
