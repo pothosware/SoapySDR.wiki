@@ -100,6 +100,7 @@ Modules
 * `Epiq Sidekiq`_
 * `NetSDR support`_
 * `XTRX support`_
+* `RTL TCP support`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -127,6 +128,7 @@ Modules
 .. _`Epiq Sidekiq`: https://github.com/pothosware/SoapySidekiq
 .. _`NetSDR support`: https://github.com/pothosware/SoapyNetSDR/wiki
 .. _`XTRX support`: https://github.com/xtrx-sdr/libxtrx
+.. _`RTL TCP support`: https://github.com/pothosware/SoapyRTLTCP
 
 --------------------------------------------
 Platforms
