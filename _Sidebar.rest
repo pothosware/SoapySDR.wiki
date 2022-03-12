@@ -14,6 +14,7 @@ Resources
 * `SoapySDR header files`_
 * `Doxygen documentation`_
 * `Python binding support`_
+* `LuaJIT binding support`_
 * `GO binding support`_
 * `Rust binding support`_
 * `Julia binding support`_
@@ -25,6 +26,7 @@ Resources
 .. _`SoapySDR header files`: https://github.com/pothosware/SoapySDR/tree/master/include/SoapySDR
 .. _`Doxygen documentation`: http://pothosware.github.io/SoapySDR/doxygen/index.html
 .. _`Python binding support`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
+.. _`LuaJIT binding support`: https://github.com/pothosware/SoapySDR/wiki/LuaJITSupport
 .. _`GO binding support`: https://github.com/pothosware/go-soapy-sdr/wiki
 .. _`Rust binding support`: https://github.com/kevinmehall/rust-soapysdr
 .. _`Julia binding support`: https://github.com/JuliaTelecom/SoapySDR.jl
