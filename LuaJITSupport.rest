@@ -78,7 +78,7 @@ Basic example
 
     -- Receive some samples.
     for i = 0,10 do
-        local ret, flags, timeNs = unpack(sdr:readStream(rxStream, cf32Buff2D, mtu)
+        local ret, flags, timeNs = unpack(sdr:readStream(rxStream, cf32Buff2D, mtu))
         print(ret) -- Num samples or error code
         print(flags) -- Flags set by receive operation
         print(timeNs) -- Timestamp for receive buffer
@@ -98,7 +98,7 @@ More examples
 Native Lua types vs. LuaJIT types
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-LuaJIT has its own `type system`_, with variables corresponding to C types rather than native Lua types. For the sake of simplicity, the SoapySDR LuaJIT API always returns native Lua types (number, string, boolean) for primitives, with the only exception being complex numbers, in which case the API returns LuaJIT's native :code:`complex` type. SoapySDR C structs are returned as-is, unless the struct includes buffers or :code:`const char*` strings, in which case the output is converted to a more convenient table.
+LuaJIT has its own `type system`_, with variables corresponding to C types rather than native Lua types. For the sake of simplicity, the SoapySDR LuaJIT API always returns native Lua types (number, string, boolean) for primitives, with the only exception being complex numbers, in which case the API returns LuaJIT's native :code:`complex` type. SoapySDR C structs are converted to tables with equivalent fields.
 
 For input parameters, the SoapySDR LuaJIT API accepts both native Lua types and LuaJIT C types, converting them internally. For input variables taking in C structs with buffers or :code:`const char*` strings, the API accepts Lua tables/arrays with the equivalent fields, converting them internally.
 
@@ -108,22 +108,17 @@ For input parameters, the SoapySDR LuaJIT API accepts both native Lua types and 
 Factory API
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-The Device::make() and Device::unmake() factory functions are not used in Python.
-Rather, the Device constructor directly calls into the make() factory,
-and the Device destructor directly calls into unmake() for cleanup.
-In addition, there are no associated thread-safety issues because the factory calls are protected by a Python mutex.
+Per some Lua conventions, the :code:`Device::make()` factory function is replaced by :code:`Device.new()`, and destruction
+automatically occurs when the object goes out of scope.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Stream API
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-The readStream() and writeStream() calls do not support C++'s return-by-reference.
+The :code:`readStream()` and :code:`writeStream()` calls do not support C++'s return-by-reference.
 Therefore, any readback parameters are not passed into the associated calls.
-Rather, they are returned in the result object which contains
-the normal return code, output flags, and output timeNs.
+These functions return multiple values, which can be parsed as an array or separated
+into multiple variables with Lua's :code:`unpack()` function.
 
-Rather than a pointer array, the readStream() and writeStream() calls
-expect a list of numpy arrays for the receive and transmit buffers.
-Notice that both calls support multiple channels; they must have a **list** of buffers, one per channel.
-Also, be careful about data types. In the example the stream was configured for complex float32,
-and we use the corresponding numpy data type: numpy.complex64.
+These functions take in the same C buffers as the main C++ API, with these allocated through
+LuaJIT's FFI.
