@@ -35,7 +35,7 @@ Vendor neutral
 
 SoapySDR is not tied to any particular SDR hardware vendor.
 We try to generalize the SoapySDR API to support most devices out there,
-while providing hooks for users to access vendor-specific funtionalities.
+while providing hooks for users to access vendor-specific functionalities.
 
 --------------------
 Platform independent
@@ -205,12 +205,14 @@ The client API is what users and platform maintainers write their code with to u
 * SoapySDR offers a Python API through the `SoapySDR Python module`_
 * SoapySDR supports GO bindings through the `SoapySDR GO project`_
 * SoapySDR supports Rust bindings through the `SoapySDR Rust project`_
+* SoapySDR offers a LuaJIT API through the `SoapySDR LuaJIT module`_
 
 Example code:
 
 * The `C API example wiki page`_ includes a basic example
 * The `C++ API example wiki page`_ includes a basic C++ example
 * The `SoapySDR Python module`_ contains a python example
+* The `SoapySDR LuaJIT module`_ contains a LuaJIT example
 
 .. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp
 .. _`doxygen`: https://pothosware.github.io/SoapySDR/doxygen/latest/classSoapySDR_1_1Device.html
@@ -218,6 +220,7 @@ Example code:
 .. _`SoapySDR Python module`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
 .. _`C API example wiki page`: https://github.com/pothosware/SoapySDR/wiki/C_API_Example
 .. _`C++ API example wiki page`: https://github.com/pothosware/SoapySDR/wiki/Cpp_API_Example
+.. _`SoapySDR LuaJIT module`: https://github.com/pothosware/SoapySDR/wiki/LuaJITSupport
 .. _`SoapySDR GO project`: https://github.com/pothosware/go-soapy-sdr/wiki
 .. _`SoapySDR Rust project`: https://github.com/kevinmehall/rust-soapysdr
 
