@@ -22,6 +22,7 @@ Dependencies
 
 The following dependencies are needed to build SoapySDR's .NET bindings. Links to prebuilt installers within.
 
+- MSVC toolkit 1920+ / Visual Studio 16+
 - `CMake`_ (3.8)+: necessary for native C# support
 - `SWIG`_: used to bridge C++ and C#
 
@@ -89,14 +90,14 @@ Basic example
 .. code-block:: csharp
 
     // Enumerate devices.
-    var results = SoapySDR.Device.Enumerate();
+    var results = Pothoware.SoapySDR.Device.Enumerate();
     foreach(var result in results)
         System.Console.WriteLine(result);
 
     // Create device instance.
     // Args can be user-defined or from the enumeration result.
     var args = "driver=rtlsdr";
-    var sdr = new SoapySDR.Device(args);
+    var sdr = new Pothoware.SoapySDR.Device(args);
 
     // Query device info.
     System.Console.WriteLine("Antennas:");
