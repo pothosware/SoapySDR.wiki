@@ -50,13 +50,6 @@ Device identification getters are now accessed by read-only properties. For exam
 - .NET: ``key = sdr.HardwareKey``
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Native enum types
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
-::
-
-    TODO
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Setting/Sensor convenience functions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ::
@@ -65,13 +58,6 @@ Setting/Sensor convenience functions
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 New stream classes
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
-::
-
-    TODO
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Templated conversion functions
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ::
 
@@ -90,31 +76,31 @@ Basic example
 .. code-block:: csharp
 
     // Enumerate devices.
-    var results = Pothoware.SoapySDR.Device.Enumerate();
+    var results = Pothosware.SoapySDR.Device.Enumerate();
     foreach(var result in results)
         System.Console.WriteLine(result);
 
     // Create device instance.
     // Args can be user-defined or from the enumeration result.
     var args = "driver=rtlsdr";
-    var sdr = new Pothoware.SoapySDR.Device(args);
+    var sdr = new Pothosware.SoapySDR.Device(args);
 
     // Query device info.
     System.Console.WriteLine("Antennas:");
-    foreach(var antenna in sdr.ListAntennas(SoapySDR.Direction.Rx, 0)))
+    foreach(var antenna in sdr.ListAntennas(Pothosware.SoapySDR.Direction.Rx, 0)))
         System.Console.WriteLine(" * " + antenna);
 
     System.Console.WriteLine("Gains:");
-    foreach(var gain in sdr.ListGains(SoapySDR.Direction.Rx, 0)))
+    foreach(var gain in sdr.ListGains(Pothosware.SoapySDR.Direction.Rx, 0)))
         System.Console.WriteLine(" * " + gain);
 
     System.Console.WriteLine("Frequency ranges:");
-    foreach(var freqRange in sdr.GetFrequencyRange(SoapySDR.Direction.Rx, 0)))
+    foreach(var freqRange in sdr.GetFrequencyRange(Pothosware.SoapySDR.Direction.Rx, 0)))
         System.Console.WriteLine(" * " + freqRange);
 
     // Apply settings.
-    sdr.SetSampleRate(SoapySDR.Direction.Rx, 0, 1e6);
-    sdr.SetFrequency(SoapySDR.Direction.Rx, 0, 912.3e6);
+    sdr.SetSampleRate(Pothosware.SoapySDR.Direction.Rx, 0, 1e6);
+    sdr.SetFrequency(Pothosware.SoapySDR.Direction.Rx, 0, 912.3e6);
 
     // Setup a stream (complex floats).
     var rxStream = sdr.SetupComplexRxStream<float>(new uint[]{0}, "");
@@ -128,7 +114,7 @@ Basic example
     {
         SoapySDR.StreamResult streamResult;
 
-        var errorCode = rxStream.Read<float>(ref buff, SoapySDR.StreamFlags.None, 0, 0, out streamResult);
+        var errorCode = rxStream.Read<float>(ref buff, Pothosware.SoapySDR.StreamFlags.None, 0, 0, out streamResult);
         System.Console.WriteLine("Error code:     " + errorCode);
         System.Console.WriteLine("Receive flags:  " + streamResult.Flags);
         System.Console.WriteLine("Timestamp (ns): " + streamResult.TimeNs);
