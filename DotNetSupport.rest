@@ -112,7 +112,7 @@ Basic example
     // Receive some samples.
     for(var i = 0; i < 10; ++i)
     {
-        SoapySDR.StreamResult streamResult;
+        Pothosware.SoapySDR.StreamResult streamResult;
 
         var errorCode = rxStream.Read<float>(ref buff, Pothosware.SoapySDR.StreamFlags.None, 0, 0, out streamResult);
         System.Console.WriteLine("Error code:     " + errorCode);
