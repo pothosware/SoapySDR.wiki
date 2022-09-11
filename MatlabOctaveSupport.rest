@@ -2,17 +2,52 @@
 Matlab/Octave bindings for SoapySDR
 ============================================
 
+-----
+
 **If you've stumbled upon this page, this is referring to in-progress development, and the information within can change at any point before release.**
 
 See `this`_ branch.
 
-.. _`this`: https://github.com/pothosware/SoapySDR/tree/wip/mex branch.
+-----
+
+The Matlab and Octave SoapySDR bindings use the `MEX`_ interface to provide a common API,
+allowing scripts to be used for both programs. The API is largely based on that of the C++ API,
+with some extensions added to provide a more familiar user experience. Overloaded functions are
+separated, with each function matching the corresponding C API function name.
+
+Deviations from this policy are documented below.
+
+.. _`this`: https://github.com/pothosware/SoapySDR/tree/wip/mex
+.. _`MEX`: https://en.wikipedia.org/wiki/MEX_file
 
 --------------------------
 Dependencies
 --------------------------
 
-TODO
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Matlab
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+**TODO**
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Octave
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* Any recent version should be fine. Development was done with Octave 5.2.0 and 7.2.0.
+* The Octave installation must include the ``octave-config`` and ``mkoctfile`` programs.
+
+**Ubuntu**
+
+```
+sudo apt install liboctave-dev
+```
+
+**OS X**
+
+```
+brew install octave
+```
 
 --------------------------
 Changes for Matlab/Octave API
@@ -22,7 +57,13 @@ Changes for Matlab/Octave API
 Passing in options
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-// TODO
+**TODO**
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Streaming
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+**TODO**
 
 --------------------------
 Basic example
@@ -30,7 +71,23 @@ Basic example
 
 .. code-block:: matlab
 
-    TODO
+    % Enumerate devices
+    results = SoapySDR_Device.enumerate();
+    for result = results
+        disp(result);
+    end
+
+    % Create device instance.
+    % Args can be user-defined or from the enumeration result. (TODO: actually support this)
+    sdr = SoapySDR_Device("driver", "rtlsdr");
+
+    % Query device info.
+    printf("Antennas:\n");
+    for antenna = sdr.listAntennas(SoapySDR_Direction.Rx, 0)
+        printf(" * %s\n", antenna);
+    end
+
+    % TODO: finish
 
 --------------------------
 More examples
