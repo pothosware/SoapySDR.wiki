@@ -1,0 +1,39 @@
+============================================
+Matlab/Octave bindings for SoapySDR
+============================================
+
+**If you've stumbled upon this page, this is referring to in-progress development, and the information within can change at any point before release.**
+
+See `this`_ branch.
+
+.. _`this`: https://github.com/pothosware/SoapySDR/tree/wip/mex branch.
+
+--------------------------
+Dependencies
+--------------------------
+
+TODO
+
+--------------------------
+Changes for Matlab/Octave API
+--------------------------
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Passing in options
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+// TODO
+
+--------------------------
+Basic example
+--------------------------
+
+.. code-block:: matlab
+
+    TODO
+
+--------------------------
+More examples
+--------------------------
+
+**TODO**
