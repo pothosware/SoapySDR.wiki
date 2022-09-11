@@ -84,7 +84,31 @@ Basic example
     % Query device info.
     printf("Antennas:\n");
     for antenna = sdr.listAntennas(SoapySDR_Direction.Rx, 0)
-        printf(" * %s\n", antenna);
+        printf(" * %s\n", antenna{1});
+    end
+
+    printf("Gains:\n");
+    for gain = sdr.listGains(SoapySDR_Direction.Rx, 0)
+        printf(" * %s\n", gain{1});
+    end
+
+    printf("Frequency ranges:\n");
+    for freq_range in sdr.getFrequencyRange(SoapySDR_Direction.Rx, 0)
+        printf(" * %s\n", freq_range{1}.disp());
+    end
+
+    % Apply settings.
+    sdr.setSampleRate(SoapySDR_Direction.Rx, 0, 1e6);
+    sdr.setFrequency(SoapySDR_Direction.Rx, 0. 912.3e6);
+
+    % Set up complex float stream.
+    rx_stream = sdr.setupStream(SoapySDR_Direction.Rx, 0, SoapySDR_StreamFormat.CF32, {0}, ...
+        "bufflen", 1024, ...
+        "buffers", 15);
+
+    % Receive some samples.
+    for i = 1:10
+        
     end
 
     % TODO: finish
