@@ -2,10 +2,6 @@
 .NET bindings for SoapySDR
 ============================================
 
-**If you've stumbled upon this page, this is referring to in-progress development, and the information within can change at any point before release.**
-
-See `this`_ branch.
-
 The .NET bindings for SoapySDR give the user access to the full SoapySDR functionality
 in C#. There are some differences between the C++ API and the .NET API, primarily to
 better match C# coding conventions and take advantage of native .NET capabilities to
@@ -50,23 +46,32 @@ Device identification getters are now accessed by read-only properties. For exam
 - .NET: ``key = sdr.HardwareKey``
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Setting/Sensor convenience functions
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
-::
-
-    TODO
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
 New stream classes
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-::
 
-    TODO
+In a significant departure from the C++ API, streams are exposed as classes with their own read/write functions, rather than as opaque handles passed into the Device class. Streaming functions can read from and write to a variety of containers, allowing the classes to be used with managed C# types or arbitrary unsafe pointers.
+
+**TX**
+
+- ``T[], T[][]``
+- ``System.ReadOnlyMemory<T>, System.ReadOnlyMemory<T>[]``
+- ``System.ReadOnlySpan<T>`` (single-channel only)
+- ``IntPtr, IntPtr[]``
+
+**RX**
+
+- ``T[], T[][]``
+- ``System.Memory<T>, System.Memory<T>[]``
+- ``System.Span<T>`` (single-channel only)
+- ``IntPtr, IntPtr[]``
+
+Also, rather than returning multiple values via output parameters, streaming functions return these values via a single output class, whose fields correspond to the output values for the given function. See ``Pothosware.SoapySDR.StreamResult``.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Other
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+- ``SOAPY_SDR_*`` #defines have been changed to proper C# enums. For example, ``SOAPY_SDR_TX`` becomes ``Pothosware.SoapySDR.Direction.Tx``.
 - Functions that accept ``SoapySDR::Kwargs`` as arguments on the C++ layer can accept either a string or any ``IDictionary<string, string>`` subclass.
 
 --------------------------
@@ -103,7 +108,7 @@ Basic example
     sdr.SetFrequency(Pothosware.SoapySDR.Direction.Rx, 0, 912.3e6);
 
     // Setup a stream (complex floats).
-    var rxStream = sdr.SetupComplexRxStream<float>(new uint[]{0}, "");
+    var rxStream = sdr.SetupRxStream<float>(new uint[]{0}, "");
     rxStream.Activate(); // Start streaming
 
     // Create a reusable array for RX samples.
@@ -128,6 +133,4 @@ Basic example
 More examples
 --------------------------
 
-**TODO**
-
-* https://github.com/pothosware/SoapySDR/tree/master/csharp/apps
+* https://github.com/pothosware/SoapySDR/tree/master/swig/csharp/apps
