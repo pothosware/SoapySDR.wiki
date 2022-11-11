@@ -206,6 +206,7 @@ The client API is what users and platform maintainers write their code with to u
 * SoapySDR supports GO bindings through the `SoapySDR GO project`_
 * SoapySDR supports Rust bindings through the `SoapySDR Rust project`_
 * SoapySDR offers a LuaJIT API through the `SoapySDR LuaJIT module`_
+* SoapySDR offers a .NET API through the `SoapySDR .NET module`_
 
 Example code:
 
@@ -213,6 +214,7 @@ Example code:
 * The `C++ API example wiki page`_ includes a basic C++ example
 * The `SoapySDR Python module`_ contains a python example
 * The `SoapySDR LuaJIT module`_ contains a LuaJIT example
+* The `SoapySDR .NET module`_ contains a .NET example
 
 .. _`SoapySDR::Device class`: https://github.com/pothosware/SoapySDR/blob/master/include/SoapySDR/Device.hpp
 .. _`doxygen`: https://pothosware.github.io/SoapySDR/doxygen/latest/classSoapySDR_1_1Device.html
@@ -221,6 +223,7 @@ Example code:
 .. _`C API example wiki page`: https://github.com/pothosware/SoapySDR/wiki/C_API_Example
 .. _`C++ API example wiki page`: https://github.com/pothosware/SoapySDR/wiki/Cpp_API_Example
 .. _`SoapySDR LuaJIT module`: https://github.com/pothosware/SoapySDR/wiki/LuaJITSupport
+.. _`SoapySDR .NET module`: https://github.com/pothosware/SoapySDR/wiki/DotNetSupport
 .. _`SoapySDR GO project`: https://github.com/pothosware/go-soapy-sdr/wiki
 .. _`SoapySDR Rust project`: https://github.com/kevinmehall/rust-soapysdr
 
