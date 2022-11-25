@@ -146,7 +146,7 @@ GNU Radio
 
 * In addition, `SoapyUHD`_ can provide UHD binding for SoapySDR, such that SoapySDR supported devices can be used within the gr-uhd source/sink blocks. Users must ensure that the SoapyUHD support module is installed in UHD's module search path. Read more: https://github.com/pothosware/SoapyUHD/wiki#soapy-devices-in-uhd
 
-.. _`gr-soapy`: https://gitlab.com/librespacefoundation/gr-soapy
+.. _`gr-soapy`: https://github.com/gnuradio/gnuradio/tree/main/gr-soapy
 .. _`GrOsmoSDR`: https://osmocom.org/projects/gr-osmosdr/wiki/GrOsmoSDR
 .. _`GQRX`: http://gqrx.dk/
 .. _`SoapyUHD`: https://github.com/pothosware/SoapyUHD/wiki
@@ -179,10 +179,8 @@ Dependencies
 
 SoapySDR itself has very few dependencies.
 To build SoapySDR, the only dependencies are a C++ compiler and CMake.
-However, individual vendor dependencies may vary widely.
-Also, the `optional Python bindings`_ include some additional dependencies.
-
-.. _`optional Python bindings`: https://github.com/pothosware/SoapySDR/wiki/PythonSupport
+However, individual vendor dependencies may vary widely. Also, the various
+language bindings may bring in additional dependencies.
 
 --------------------
 Installation
