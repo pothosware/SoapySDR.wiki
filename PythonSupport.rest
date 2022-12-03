@@ -81,6 +81,10 @@ More examples
 
 * https://github.com/pothosware/SoapySDR/tree/master/swig/python/apps
 
+--------------------------
+Differences from C++ API
+--------------------------
+
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Factory API
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
