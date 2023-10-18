@@ -99,8 +99,8 @@ Unix instructions
     mkdir build
     cd build
     cmake ..
-    make -j4
-    sudo make install
+    make -j`nproc`
+    sudo make install -j`nproc`
     sudo ldconfig #needed on debian systems
     SoapySDRUtil --info
 
