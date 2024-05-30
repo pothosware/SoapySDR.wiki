@@ -25,8 +25,8 @@ Registration API
 -------------------------------------------------------------------------
 
 The registration API is the entry point into SoapySDR.
-Every device must register a discovery function that can find your device on the system;
-and a factory function that can instantiate an instance of your overloaded Device class.
+Every device must register a **discovery** function that can find your device on the system;
+and a **factory** function that can instantiate an instance of your overloaded Device class.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Discovering devices
