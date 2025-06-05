@@ -166,6 +166,7 @@ Platforms
 * `SDR++`_
 * `Seify`_
 * `Abraca DAB radio`_
+* `SkyRoof`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -191,3 +192,4 @@ Platforms
 .. _`SDR++`: https://github.com/AlexandreRouma/SDRPlusPlus
 .. _`Seify`: https://github.com/FutureSDR/seify
 .. _`Abraca DAB radio`: https://github.com/KejPi/AbracaDABra
+.. _`SkyRoof`: https://ve3nea.github.io/SkyRoof/index.html
