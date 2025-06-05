@@ -110,6 +110,7 @@ Graphical
 * `OpenWebRX`_ is a multi-user SDR receiver that can be operated from any web browser.
 * `SDR++`_ is a cross-platform and open source SDR software with the aim of being bloat free and simple to use.
 * `Abraca DAB radio`_ is a DAB/DAB+ Qt6 cross-platform receiver application.
+* `SkyRoof`_ is an SDR-based satellite tracker for Windows, calls SoapySDR via pinvoke.
 
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
