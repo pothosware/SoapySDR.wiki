@@ -125,6 +125,7 @@ Graphical
 .. _`OpenWebRX`: https://github.com/jketterl/openwebrx/wiki
 .. _`SDR++`: https://github.com/AlexandreRouma/SDRPlusPlus
 .. _`Abraca DAB radio`: https://github.com/KejPi/AbracaDABra
+.. _`SkyRoof`: https://ve3nea.github.io/SkyRoof/index.html
 
 --------------------
 Pothos SDR
