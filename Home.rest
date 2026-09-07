@@ -167,6 +167,8 @@ Command line
 * `HackTV`_ is an analogue TV transmitter with bindings for Soapy SDR.
 * `ODR-DabMod`_ is a DAB (Digital Audio Broadcasting) modulator compliant to ETSI EN 300 401.
 * `Suscan`_ is a realtime DSP processing library. It provides a set of useful abstractions to perform dynamic digital signal analysis and demodulation.
+* `MMDVM-IQ`_ is an MMDVM firmware that supports the D-Star, DMR, System Fusion, P25, NXDN, POCSAG, and FM modes.
+* `MMDVM-Multi`_ can transmit multiple RF channels at once using the D-Star, DMR, System Fusion, P25, NXDN, POCSAG, and FM modes.
 
 .. _`RTLSDR-Airband`: https://github.com/szpajder/RTLSDR-Airband#rtlsdr-airband
 .. _`RTL433 project`: https://github.com/merbanan/rtl_433
@@ -174,6 +176,8 @@ Command line
 .. _`HackTV`: https://github.com/fsphil/hacktv
 .. _`ODR-DabMod`: https://github.com/Opendigitalradio/ODR-DabMod
 .. _`Suscan`: https://github.com/BatchDrake/Suscan
+.. _`MMDVM-IQ`: https://github.com/g4klx/MMDVM-IQ
+.. _`MMDVM-Multi`: https://github.com/g4klx/MMDVM-Multi
 
 ^^^^^^^^^^^^^^^^^^^^^^^
 Using SoapySDR
