@@ -107,6 +107,7 @@ Modules
 * `RTL TCP support`_
 * `SpyServer support`_
 * `Afedri support`_
+* `ka9q-radio support`_
 
 .. _`Example support`: https://github.com/pothosware/SoapySDR/tree/master/ExampleDriver
 .. _`Remote access`: https://github.com/pothosware/SoapyRemote/wiki
@@ -137,6 +138,7 @@ Modules
 .. _`RTL TCP support`: https://github.com/pothosware/SoapyRTLTCP
 .. _`SpyServer support`: https://github.com/pothosware/SoapySpyServer/wiki
 .. _`Afedri support`: https://github.com/alexander-sholohov/SoapyAfedri
+.. _`ka9q-radio support`: https://github.com/ka9q/SoapyKA9Q
 
 --------------------------------------------
 Platforms
@@ -167,6 +169,8 @@ Platforms
 * `Seify`_
 * `Abraca DAB radio`_
 * `SkyRoof`_
+* `SDRPlusPlus`_
+* `AbracaDABra`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -193,3 +197,5 @@ Platforms
 .. _`Seify`: https://github.com/FutureSDR/seify
 .. _`Abraca DAB radio`: https://github.com/KejPi/AbracaDABra
 .. _`SkyRoof`: https://ve3nea.github.io/SkyRoof/index.html
+.. _`SDRPlusPlus`: https://github.com/AlexandreRouma/SDRPlusPlus
+.. _`AbracaDABra`: https://github.com/KejPi/AbracaDABra
