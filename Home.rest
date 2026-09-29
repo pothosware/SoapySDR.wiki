@@ -113,6 +113,7 @@ Graphical
 * `SDR++`_ is a cross-platform and open source SDR software with the aim of being bloat free and simple to use.
 * `Abraca DAB radio`_ is a DAB/DAB+ Qt6 cross-platform receiver application.
 * `SkyRoof`_ is an SDR-based satellite tracker for Windows, calls SoapySDR via pinvoke.
+* `SDROxide`is a multiplatform SDR app with SoapySDR support.
 
 .. _`QSpectrumAnalyzer`: https://github.com/xmikos/qspectrumanalyzer
 .. _`Welle.io DAB/DAB+`: https://www.welle.io/
@@ -128,6 +129,7 @@ Graphical
 .. _`SDR++`: https://github.com/AlexandreRouma/SDRPlusPlus
 .. _`Abraca DAB radio`: https://github.com/KejPi/AbracaDABra
 .. _`SkyRoof`: https://ve3nea.github.io/SkyRoof/index.html
+.. _`SDROxide`: https://github.com/dividebysandwich/sdroxide
 
 --------------------
 Pothos SDR
