@@ -171,6 +171,7 @@ Platforms
 * `SkyRoof`_
 * `MMDVM-IQ`_
 * `MMDVM-Multi`_
+* `SDROxide`_
 
 .. _`Pothos SDR`: https://github.com/pothosware/PothosSoapy/wiki
 .. _`Cubic SDR`: http://cubicsdr.com/
@@ -199,3 +200,4 @@ Platforms
 .. _`SkyRoof`: https://ve3nea.github.io/SkyRoof/index.html
 .. _`MMDVM-IQ`: https://github.com/g4klx/MMDVM-IQ
 .. _`MMDVM-Multi`: https://github.com/g4klx/MMDVM-Multi
+.. _`SDROxide`: https://github.com/dividebysandwich/sdroxide
